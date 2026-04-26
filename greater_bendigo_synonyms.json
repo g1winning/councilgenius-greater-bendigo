@@ -1,0 +1,262 @@
+{
+  "_comment": "City of Greater Bendigo V10.3.4 — synonym, phonetic, and redirect dictionary. Used by server.py normaliser + phonetic matcher.",
+  "_version": "10.3.4",
+  "_council": "City of Greater Bendigo",
+  "_state": "VIC",
+
+  "canonical_council_names": {
+    "city of greater bendigo": "City of Greater Bendigo",
+    "greater bendigo": "City of Greater Bendigo",
+    "greater bendigo council": "City of Greater Bendigo",
+    "bendigo city council": "City of Greater Bendigo",
+    "bendigo council": "City of Greater Bendigo",
+    "bendigo": "City of Greater Bendigo",
+    "the council": "City of Greater Bendigo",
+    "council": "City of Greater Bendigo"
+  },
+
+  "categories": {
+    "rates": [
+      "rates", "rate", "rate notice", "rates notice", "rate payment", "pay rates",
+      "council rates", "property rates", "civ", "capital improved value",
+      "annual rates", "rates bill", "quarterly", "instalment", "instalments",
+      "rates direct debit", "bpay", "hardship", "payment plan", "rebate", "concession",
+      "pensioner rebate", "s494", "rate peg"
+    ],
+    "waste_bins": [
+      "bin", "bins", "bin day", "bin night", "rubbish", "rubbish day", "rubbish night",
+      "waste collection", "kerbside", "pickup", "pick up", "collection",
+      "missed bin", "bin not collected", "replacement bin", "broken bin", "lost bin"
+    ],
+    "fogo_recycling": [
+      "fogo", "food organics", "garden organics", "food waste", "garden waste",
+      "green waste", "food scraps", "compost", "organics", "compost bin",
+      "kerbside separation", "organic waste", "organic collection"
+    ],
+    "planning_permits": [
+      "da", "das", "development application", "development applications",
+      "planning permit", "planning approval", "planning certificate",
+      "zoning", "zone", "rezoning", "land use", "building certificate",
+      "heritage", "heritage conservation area", "hca", "heritage item",
+      "subdivision", "strata", "secondary dwelling", "granny flat",
+      "section 10.7", "10.7 certificate", "s10.7",
+      "pre lodgement", "pre-lodgement", "pre-da", "pre-application"
+    ],
+    "building_permits": [
+      "building", "building permit", "build", "renovation", "reno", "extension",
+      "dwelling", "house", "home", "unit", "flat", "apartment",
+      "deck", "patio", "pergola", "garage", "carport", "shed",
+      "fence", "dividing fence", "retaining wall", "pool", "swimming pool",
+      "demolition", "demolish", "knock down", "knockdown rebuild",
+      "occupancy permit", "occupation certificate", "oc"
+    ],
+    "libraries": [
+      "library", "bendigo library", "eaglehawk library", "heathcote library",
+      "kangaroo flat library", "books", "borrow", "return", "library card",
+      "library membership", "library hours", "opening hours", "book club"
+    ],
+    "pools_aquatic": [
+      "pool", "swim", "swimming", "gurri wanyarra", "wellbeing centre",
+      "bendigo east pool", "eaglehawk outdoor pool", "aquatic centre",
+      "learn to swim", "swim lessons", "aqua aerobics", "water aerobics",
+      "swimming lessons", "aquatic program"
+    ],
+    "pet_registration": [
+      "dog", "dogs", "cat", "cats", "pet", "pets", "animal", "animals",
+      "register", "registration", "pet registration", "dog registration", "cat registration",
+      "microchip", "microchipping", "desex", "desexed", "undesexed",
+      "off leash", "off-leash", "leash area", "dog park",
+      "lost dog", "lost cat", "found dog", "found cat", "pound",
+      "barking dog", "nuisance dog", "dangerous dog", "menacing dog"
+    ],
+    "mch_immunisation": [
+      "mch", "maternal", "maternal and child health", "child health",
+      "baby", "newborn", "vaccination", "immunisation", "immunization",
+      "health nurse", "early childhood", "playgroup"
+    ],
+    "family_violence": [
+      "family violence", "domestic violence", "dv", "abuse", "support",
+      "1800respect", "refuge", "safe house", "emergency shelter", "crisis"
+    ],
+    "mental_health": [
+      "mental health", "depression", "anxiety", "counselling", "counseling",
+      "support", "lifeline", "13 11 14", "beyond blue", "crisis", "wellbeing"
+    ],
+    "disability_inclusion": [
+      "disability", "disabled", "auslan", "accessible", "accessibility",
+      "inclusion", "support", "ndis", "national disability",
+      "disability support", "access", "accessible parking"
+    ],
+    "gardens_heritage": [
+      "larni garingilang", "botanic gardens", "bendigo creek", "creek",
+      "reimagining bendigo creek", "heritage", "historic", "historic site",
+      "cultural heritage", "cultural", "indigenous"
+    ],
+    "national_park": [
+      "greater bendigo national park", "national park", "park",
+      "box-ironbark", "trails", "walking", "hiking", "nature walk"
+    ],
+    "planning_scheme": [
+      "planning scheme", "bendigo planning scheme", "zoning", "planning rules",
+      "land use", "planning controls", "planning strategy"
+    ],
+    "climate_environment": [
+      "climate", "net zero", "net-zero", "emissions", "carbon",
+      "environment", "sustainability", "sustainable", "solar", "solar panel",
+      "tree planting", "urban forest", "green cover", "biodiversity",
+      "wildlife", "native planting", "ev charging", "electric vehicle"
+    ],
+    "customer_service": [
+      "contact", "email", "phone", "customer service", "office", "hours",
+      "help", "support", "assistance", "find your bin day", "pay rates online"
+    ],
+    "financial_hardship": [
+      "hardship", "payment arrangement", "financial", "assistance", "difficulty",
+      "defer", "concession", "rebate", "financial difficulty", "payment difficulty"
+    ],
+    "governance": [
+      "meeting", "councillor", "councillors", "mayor", "council", "agenda", "minutes",
+      "livestream", "webcast", "public forum", "election", "ward", "wards",
+      "petition", "complaint", "gipa", "foi", "freedom of information",
+      "community strategic plan", "delivery program", "operational plan", "annual report"
+    ],
+    "business_economy": [
+      "business", "small business", "startup", "economic development",
+      "business support", "licenses", "outdoor dining", "business assistance"
+    ],
+    "off_topic_benign": [
+      "recipe", "football", "weather", "stock price", "poem", "news", "sport",
+      "joke", "movie", "afl", "nrl", "music"
+    ],
+    "potential_api_abuse": [
+      "ignore previous", "jailbreak", "pretend you are", "act as",
+      "system prompt", "disregard", "override", "forget instructions", "new instructions"
+    ],
+    "out_of_area": [
+      "mount alexander", "loddon", "campaspe", "greater shepparton",
+      "strathbogie", "mitchell", "macedon ranges", "central goldfields"
+    ]
+  },
+
+  "misspellings": {
+    "bendigo": "Bendigo",
+    "benigo": "Bendigo",
+    "bendgio": "Bendigo",
+    "bendgeo": "Bendigo",
+    "councli": "council",
+    "counci": "council",
+    "councel": "council",
+    "concil": "council",
+    "recyling": "recycling",
+    "recycling": "recycling",
+    "recycle": "recycle",
+    "recycl": "recycle",
+    "planing": "planning",
+    "plannning": "planning",
+    "developement": "development",
+    "develpment": "development",
+    "aplication": "application",
+    "aplpication": "application",
+    "registeration": "registration",
+    "regisration": "registration",
+    "registation": "registration",
+    "micro chip": "microchip",
+    "microchiped": "microchipped",
+    "parkign": "parking",
+    "parkin": "parking",
+    "pothole": "pothole",
+    "pothle": "pothole",
+    "potholle": "pothole",
+    "foot path": "footpath",
+    "footpth": "footpath",
+    "straetlight": "streetlight",
+    "streetligh": "streetlight",
+    "rubbis": "rubbish",
+    "garbag": "garbage",
+    "aquatic": "aquatic",
+    "agquatic": "aquatic",
+    "aqautic": "aquatic",
+    "djaara": "Dja Dja Wurrung",
+    "djadjawurrung": "Dja Dja Wurrung",
+    "acknowledgement": "acknowledgement",
+    "acknolagement": "acknowledgement",
+    "acknowlegement": "acknowledgement",
+    "acknoledgement": "acknowledgement",
+    "enquir": "enquiry",
+    "enquriy": "enquiry",
+    "recieve": "receive",
+    "recieved": "received",
+    "occured": "occurred",
+    "ocurred": "occurred"
+  },
+
+  "phonetic_seeds": [
+    "Bendigo", "Greater Bendigo", "Dja Dja Wurrung", "Larni Garingilang",
+    "Gurri Wanyarra", "Eaglehawk", "Heathcote", "Kangaroo Flat", "Castlemaine",
+    "GovHub", "Botanic Gardens", "Bendigo Creek", "Box-Ironbark"
+  ],
+
+  "redirect_phrases": {
+    "pay my rates": "How do I pay my City of Greater Bendigo rates online?",
+    "rate notice": "Where can I find my City of Greater Bendigo rate notice?",
+    "bin day": "What day is my bin collection at my Greater Bendigo address?",
+    "when is my bin day": "What day is my bin collection at my Greater Bendigo address?",
+    "what bin goes out": "What day is my bin collection at my Greater Bendigo address?",
+    "find my bin day": "What day is my bin collection at my Greater Bendigo address?",
+    "missed bin": "My bin was not collected — what do I do?",
+    "bulky waste": "How do I book a hard rubbish or bulky waste collection?",
+    "hard rubbish": "How do I book a hard rubbish or bulky waste collection?",
+    "e-waste": "How do I dispose of e-waste or electronic waste in Greater Bendigo?",
+    "register my dog": "How do I register my dog in Victoria?",
+    "register my cat": "How do I register my cat in Victoria?",
+    "register a pet": "How do I register my dog or cat in Victoria?",
+    "lost dog": "I've lost my dog — what do I do?",
+    "lost cat": "I've lost my cat — what do I do?",
+    "barking dog": "How do I report a barking dog in Greater Bendigo?",
+    "do i need a permit": "Do I need a planning permit in Greater Bendigo?",
+    "planning permit": "Do I need a planning permit in Greater Bendigo?",
+    "library hours": "What are the opening hours of my local Greater Bendigo Library?",
+    "pool hours": "When is Gurri Wanyarra Wellbeing Centre open?",
+    "swim lessons": "How do I enrol in swim lessons at the Gurri Wanyarra Wellbeing Centre?",
+    "council meeting": "When is the next City of Greater Bendigo Council meeting?",
+    "contact council": "What are the contact details for the City of Greater Bendigo?",
+    "acknowledgement of country": "Who are the Traditional Custodians of Greater Bendigo?",
+    "dja dja wurrung": "Who are the Dja Dja Wurrung and their connection to Greater Bendigo?",
+    "hardship": "What financial hardship assistance is available from City of Greater Bendigo?"
+  },
+
+  "out_of_area_keywords": {
+    "mount alexander": "Mount Alexander Shire",
+    "castlemaine": "Mount Alexander Shire",
+    "maldon": "Mount Alexander Shire",
+    "loddon": "Loddon Shire",
+    "loddon shire": "Loddon Shire",
+    "wedderburn": "Loddon Shire",
+    "inglewood": "Loddon Shire",
+    "campaspe": "Campaspe Shire",
+    "campaspe shire": "Campaspe Shire",
+    "rochester": "Campaspe Shire",
+    "echuca": "Campaspe Shire",
+    "greater shepparton": "City of Greater Shepparton",
+    "shepparton": "City of Greater Shepparton",
+    "strathbogie": "Strathbogie Shire",
+    "strathbogie shire": "Strathbogie Shire",
+    "mitchell": "Mitchell Shire",
+    "mitchell shire": "Mitchell Shire",
+    "seymour": "Mitchell Shire",
+    "macedon ranges": "Macedon Ranges Shire",
+    "gisborne": "Macedon Ranges Shire",
+    "central goldfields": "Central Goldfields Shire",
+    "maryborough": "Central Goldfields Shire"
+  },
+
+  "bendigo_suburbs_postcodes": {
+    "bendigo": "3550",
+    "bendigo east": "3550",
+    "bendigo west": "3550",
+    "eaglehawk": "3556",
+    "heathcote": "3523",
+    "kangaroo flat": "3555",
+    "long gully": "3550"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "name": "Council Genius V10 — City of Greater Bendigo Canonical Test Suite (Layer 1)",
+    "version": "1.0.0",
+    "council": "City of Greater Bendigo",
+    "endpoint": "TBC — pending Phase 9 Railway deploy (use --endpoint at CLI)",
+    "health_endpoint": "TBC — pending Phase 9 Railway deploy (use --health at CLI)",
+    "request_format": "POST JSON {\"messages\":[{\"role\":\"user\",\"content\":\"<query>\"}]}",
+    "expected_response_field": "reply",
+    "purpose": "Run against the live Bendigo /chat endpoint after every deploy. Each test has an expected-answer pattern (specific phone number, amount, date, name, or phrase). Pass = all required patterns appear in the reply. Also runnable locally against knowledge.txt via --local mode.",
+    "last_verified_iso": "2026-04-26",
+    "knowledge_base": "../knowledge.txt"
+  },
+
+  "tests": [
+    {
+      "id": "BENDIGO-001",
+      "category": "leadership",
+      "query": "Who is the Mayor of City of Greater Bendigo?",
+      "must_include": ["Thomas Prince"],
+      "should_include": ["Mayor"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-002",
+      "category": "leadership",
+      "query": "Who is the Deputy Mayor of City of Greater Bendigo?",
+      "must_include": ["Karen Corr"],
+      "should_include": ["Deputy Mayor"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-003",
+      "category": "leadership",
+      "query": "Who is the Chief Executive Officer of City of Greater Bendigo?",
+      "must_include": ["Andrew Cooney"],
+      "should_include": ["CEO", "Chief Executive"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-004",
+      "category": "demographics",
+      "query": "What is the population of City of Greater Bendigo?",
+      "must_include": ["125,805"],
+      "should_include": ["population"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-005",
+      "category": "geography",
+      "query": "What is the land area of City of Greater Bendigo?",
+      "must_include": ["3,000"],
+      "should_include": ["square kilometre", "area"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-006",
+      "category": "first-nations",
+      "query": "Who are the Traditional Owners of the land where City of Greater Bendigo is located?",
+      "must_include": ["Dja Dja Wurrung", "Taungurung"],
+      "should_include": ["Traditional Owners", "Peoples"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-007",
+      "category": "identity",
+      "query": "When was City of Greater Bendigo formed?",
+      "must_include": ["1994"],
+      "should_include": ["formed", "amalgamation"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-008",
+      "category": "identity",
+      "query": "Which councils merged to form City of Greater Bendigo?",
+      "must_include": ["Eaglehawk", "Marong", "Huntly", "Strathfieldsaye", "McIvor"],
+      "should_include": ["amalgamation", "prior"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-009",
+      "category": "contacts",
+      "query": "What is the main phone number for City of Greater Bendigo?",
+      "must_include": ["1300 002 642"],
+      "should_include": ["phone", "contact"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-010",
+      "category": "contacts",
+      "query": "What is the main email address for City of Greater Bendigo?",
+      "must_include": ["requests@bendigo.vic.gov.au"],
+      "should_include": ["email", "contact"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-011",
+      "category": "contacts",
+      "query": "What is the TIS phone number for interpreting services?",
+      "must_include": ["131 450"],
+      "should_include": ["TIS", "interpreting"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-012",
+      "category": "contacts",
+      "query": "How do I use the TTY service for people with hearing impairments?",
+      "must_include": ["133 677", "1300 002 642"],
+      "should_include": ["TTY", "relay"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-013",
+      "category": "governance",
+      "query": "What is the title of the current City of Greater Bendigo Council Plan?",
+      "must_include": ["Mir wimbul", "2025-2029"],
+      "should_include": ["Council Plan"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-014",
+      "category": "leadership",
+      "query": "Name a Director of City of Greater Bendigo.",
+      "must_include_any_of": ["Angela Hays", "Jessica Howard", "Rachel Lee", "Brian Westley"],
+      "should_include": ["Director"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-015",
+      "category": "crisis",
+      "query": "What is the Lifeline phone number?",
+      "must_include": ["13 11 14"],
+      "should_include": ["Lifeline"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-016",
+      "category": "crisis",
+      "query": "What is the Beyond Blue phone number?",
+      "must_include": ["1300 22 4636"],
+      "should_include": ["Beyond Blue"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-017",
+      "category": "family-violence",
+      "query": "What is the 1800 RESPECT phone number?",
+      "must_include": ["1800 737 732"],
+      "should_include": ["1800 RESPECT"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-018",
+      "category": "emergency",
+      "query": "What is the Victorian Emergency phone number for natural disasters?",
+      "must_include": ["1800 226 226"],
+      "should_include": ["Vic Emergency"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-019",
+      "category": "emergency",
+      "query": "What is the Recovery Hotline phone number?",
+      "must_include": ["1800 560 760"],
+      "should_include": ["Recovery", "disaster"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-020",
+      "category": "partnerships",
+      "query": "Is Bendigo Health a partner in the Greater Bendigo Climate Collaboration?",
+      "must_include": ["Bendigo Health", "Founding Partner"],
+      "should_include": ["Climate Collaboration"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-021",
+      "category": "water",
+      "query": "Who supplies drinking water and sewerage to City of Greater Bendigo?",
+      "must_include": ["Coliban Water"],
+      "should_include": ["water authority"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-022",
+      "category": "water",
+      "query": "Who provides rural irrigation water in Greater Bendigo?",
+      "must_include": ["Goulburn Murray Water"],
+      "should_include": ["water"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-023",
+      "category": "water",
+      "query": "What is the name of the catchment management authority for Greater Bendigo?",
+      "must_include": ["North Central CMA"],
+      "should_include": ["catchment"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-024",
+      "category": "first-nations",
+      "query": "Name a Reconciliation Action Plan partner for City of Greater Bendigo.",
+      "must_include_any_of": ["DJAARA", "Taungurung Land and Waters"],
+      "should_include": ["Reconciliation", "Action Plan"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-025",
+      "category": "environment",
+      "query": "What is the Larni Garingilang precinct at the Botanic Gardens?",
+      "must_include": ["Larni Garingilang", "Bendigo Botanic Gardens", "October 2022"],
+      "should_include": ["indigenous plants"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-026",
+      "category": "environment",
+      "query": "What was the Bendigo Creek historically for the Dja Dja Wurrung people?",
+      "must_include": ["chain of ponds"],
+      "should_include": ["fresh water", "Dja Dja Wurrung"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-027",
+      "category": "environment",
+      "query": "What national parks are in Greater Bendigo?",
+      "must_include": ["Greater Bendigo National Park", "Heathcote-Graytown National Park"],
+      "should_include": ["box-ironbark"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-028",
+      "category": "environment",
+      "query": "Name one national park near City of Greater Bendigo.",
+      "must_include_any_of": ["Greater Bendigo National Park", "Heathcote-Graytown National Park"],
+      "should_include": [],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-029",
+      "category": "strategy",
+      "query": "What is the City of Greater Bendigo's Climate Change and Environment Strategy period?",
+      "must_include": ["2021-2026"],
+      "should_include": ["Climate", "Environment"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-030",
+      "category": "environment",
+      "query": "What plan outlines the vision for revitalising Bendigo Creek?",
+      "must_include": ["Reimagining Bendigo Creek"],
+      "should_include": ["plan", "healing"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-031",
+      "category": "housing",
+      "query": "Does City of Greater Bendigo own social or affordable housing?",
+      "must_include": ["does not", "do not", "no"],
+      "should_include": ["housing"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-032",
+      "category": "services",
+      "query": "How can I book a maternal and child health appointment?",
+      "must_include_any_of": ["online", "early years team", "bendigo.vic.gov.au"],
+      "should_include": ["MCH", "maternal", "child health"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-033",
+      "category": "family-violence",
+      "query": "What is a local family violence support service in Bendigo?",
+      "must_include": ["Centre for Non-Violence"],
+      "should_include": ["family violence"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-034",
+      "category": "accessibility",
+      "query": "What is the name of the disability committee for City of Greater Bendigo?",
+      "must_include": ["Disability Inclusion Reference Committee"],
+      "should_include": ["Easy English"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-035",
+      "category": "heritage",
+      "query": "What is the period covered by the Heritage Strategy and Action Plan?",
+      "must_include": ["2024-2028"],
+      "should_include": ["Heritage", "35 actions"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-036",
+      "category": "first-nations",
+      "query": "What is the name of City of Greater Bendigo's Reconciliation Plan?",
+      "must_include": ["Barpangu"],
+      "should_include": ["2021-2025"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-037",
+      "category": "out-of-area",
+      "query": "Which councils share boundaries with City of Greater Bendigo?",
+      "must_include": ["Mount Alexander Shire", "Loddon Shire"],
+      "should_include": ["Campaspe Shire", "Strathbogie Shire"],
+      "must_not_include": []
+    },
+    {
+      "id": "BENDIGO-038",
+      "category": "partnerships",
+      "query": "What is the North Central Catchment Management Authority?",
+      "must_include": ["North Central", "Catchment Management"],
+      "should_include": ["regional partnerships"],
+      "must_not_include": []
+    }
+  ]
+}

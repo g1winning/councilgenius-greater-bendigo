@@ -1,0 +1,4375 @@
+{
+  "_meta": {
+    "council": "City of Greater Bendigo",
+    "council_slug": "greater_bendigo_city_council",
+    "generated": "2026-04-26",
+    "schema_version": "v10.0",
+    "total_documents": 200,
+    "total_sections": 10,
+    "status": "PARTIAL_STUB (first 200 PDFs, extended processing required)"
+  },
+  "sections": {
+    "financials": [
+      "doc_0038",
+      "doc_0039",
+      "doc_0040",
+      "doc_0055",
+      "doc_0144",
+      "doc_0145",
+      "doc_0182",
+      "doc_0183",
+      "doc_0188",
+      "doc_0190"
+    ],
+    "forms_applications": [
+      "doc_0008",
+      "doc_0009",
+      "doc_0010",
+      "doc_0034",
+      "doc_0036",
+      "doc_0073",
+      "doc_0075",
+      "doc_0076",
+      "doc_0096",
+      "doc_0097",
+      "doc_0114",
+      "doc_0120",
+      "doc_0121",
+      "doc_0138",
+      "doc_0169",
+      "doc_0178",
+      "doc_0179",
+      "doc_0185",
+      "doc_0186",
+      "doc_0196",
+      "doc_0198"
+    ],
+    "governance_contact": [
+      "doc_0008",
+      "doc_0009",
+      "doc_0010",
+      "doc_0027",
+      "doc_0032",
+      "doc_0033",
+      "doc_0034",
+      "doc_0036",
+      "doc_0038",
+      "doc_0039",
+      "doc_0040",
+      "doc_0041",
+      "doc_0042",
+      "doc_0049",
+      "doc_0055",
+      "doc_0056",
+      "doc_0057",
+      "doc_0060",
+      "doc_0062",
+      "doc_0063",
+      "doc_0064",
+      "doc_0072",
+      "doc_0073",
+      "doc_0075",
+      "doc_0076",
+      "doc_0088",
+      "doc_0089",
+      "doc_0091",
+      "doc_0092",
+      "doc_0094",
+      "doc_0095",
+      "doc_0096",
+      "doc_0097",
+      "doc_0101",
+      "doc_0107",
+      "doc_0108",
+      "doc_0109",
+      "doc_0110",
+      "doc_0111",
+      "doc_0112",
+      "doc_0114",
+      "doc_0118",
+      "doc_0120",
+      "doc_0121",
+      "doc_0123",
+      "doc_0124",
+      "doc_0127",
+      "doc_0130",
+      "doc_0131",
+      "doc_0133",
+      "doc_0134",
+      "doc_0135",
+      "doc_0137",
+      "doc_0138",
+      "doc_0142",
+      "doc_0143",
+      "doc_0144",
+      "doc_0145",
+      "doc_0146",
+      "doc_0147",
+      "doc_0148",
+      "doc_0149",
+      "doc_0150",
+      "doc_0151",
+      "doc_0152",
+      "doc_0153",
+      "doc_0154",
+      "doc_0155",
+      "doc_0156",
+      "doc_0157",
+      "doc_0158",
+      "doc_0159",
+      "doc_0160",
+      "doc_0161",
+      "doc_0162",
+      "doc_0163",
+      "doc_0164",
+      "doc_0165",
+      "doc_0166",
+      "doc_0167",
+      "doc_0168",
+      "doc_0169",
+      "doc_0170",
+      "doc_0171",
+      "doc_0177",
+      "doc_0178",
+      "doc_0179",
+      "doc_0182",
+      "doc_0183",
+      "doc_0184",
+      "doc_0185",
+      "doc_0186",
+      "doc_0188",
+      "doc_0190",
+      "doc_0191",
+      "doc_0194",
+      "doc_0196",
+      "doc_0198",
+      "doc_0200"
+    ],
+    "health_safety": [
+      "doc_0049",
+      "doc_0060",
+      "doc_0063",
+      "doc_0088",
+      "doc_0094",
+      "doc_0109",
+      "doc_0133",
+      "doc_0191"
+    ],
+    "planning_building": [
+      "doc_0036",
+      "doc_0089",
+      "doc_0110",
+      "doc_0146",
+      "doc_0147",
+      "doc_0148",
+      "doc_0149",
+      "doc_0150",
+      "doc_0151",
+      "doc_0152"
+    ],
+    "policies_strategies": [
+      "doc_0001",
+      "doc_0002",
+      "doc_0003",
+      "doc_0004",
+      "doc_0005",
+      "doc_0006",
+      "doc_0007",
+      "doc_0011",
+      "doc_0012",
+      "doc_0013",
+      "doc_0014",
+      "doc_0015",
+      "doc_0016",
+      "doc_0017",
+      "doc_0018",
+      "doc_0019",
+      "doc_0020",
+      "doc_0021",
+      "doc_0022",
+      "doc_0023",
+      "doc_0024",
+      "doc_0025",
+      "doc_0026",
+      "doc_0027",
+      "doc_0028",
+      "doc_0029",
+      "doc_0030",
+      "doc_0031",
+      "doc_0032",
+      "doc_0033",
+      "doc_0035",
+      "doc_0037",
+      "doc_0040",
+      "doc_0042",
+      "doc_0043",
+      "doc_0044",
+      "doc_0045",
+      "doc_0046",
+      "doc_0047",
+      "doc_0048",
+      "doc_0050",
+      "doc_0051",
+      "doc_0052",
+      "doc_0053",
+      "doc_0054",
+      "doc_0057",
+      "doc_0058",
+      "doc_0059",
+      "doc_0061",
+      "doc_0062",
+      "doc_0064",
+      "doc_0065",
+      "doc_0066",
+      "doc_0067",
+      "doc_0068",
+      "doc_0069",
+      "doc_0070",
+      "doc_0071",
+      "doc_0072",
+      "doc_0074",
+      "doc_0077",
+      "doc_0078",
+      "doc_0079",
+      "doc_0080",
+      "doc_0081",
+      "doc_0082",
+      "doc_0083",
+      "doc_0084",
+      "doc_0085",
+      "doc_0086",
+      "doc_0087",
+      "doc_0090",
+      "doc_0091",
+      "doc_0092",
+      "doc_0093",
+      "doc_0095",
+      "doc_0098",
+      "doc_0099",
+      "doc_0100",
+      "doc_0101",
+      "doc_0102",
+      "doc_0103",
+      "doc_0104",
+      "doc_0105",
+      "doc_0106",
+      "doc_0107",
+      "doc_0108",
+      "doc_0110",
+      "doc_0111",
+      "doc_0112",
+      "doc_0113",
+      "doc_0115",
+      "doc_0116",
+      "doc_0117",
+      "doc_0119",
+      "doc_0122",
+      "doc_0125",
+      "doc_0126",
+      "doc_0128",
+      "doc_0129",
+      "doc_0130",
+      "doc_0132",
+      "doc_0134",
+      "doc_0136",
+      "doc_0139",
+      "doc_0140",
+      "doc_0141",
+      "doc_0142",
+      "doc_0143",
+      "doc_0146",
+      "doc_0147",
+      "doc_0148",
+      "doc_0149",
+      "doc_0150",
+      "doc_0151",
+      "doc_0152",
+      "doc_0153",
+      "doc_0154",
+      "doc_0155",
+      "doc_0157",
+      "doc_0158",
+      "doc_0159",
+      "doc_0160",
+      "doc_0161",
+      "doc_0162",
+      "doc_0163",
+      "doc_0164",
+      "doc_0165",
+      "doc_0166",
+      "doc_0167",
+      "doc_0168",
+      "doc_0170",
+      "doc_0171",
+      "doc_0172",
+      "doc_0173",
+      "doc_0174",
+      "doc_0175",
+      "doc_0176",
+      "doc_0180",
+      "doc_0181",
+      "doc_0187",
+      "doc_0189",
+      "doc_0192",
+      "doc_0193",
+      "doc_0194",
+      "doc_0195",
+      "doc_0197",
+      "doc_0199",
+      "doc_0200"
+    ],
+    "rates_payments": [
+      "doc_0057",
+      "doc_0062",
+      "doc_0064",
+      "doc_0072",
+      "doc_0092",
+      "doc_0095",
+      "doc_0130"
+    ],
+    "recreation_sport": [
+      "doc_0041",
+      "doc_0056",
+      "doc_0123",
+      "doc_0124",
+      "doc_0127",
+      "doc_0131",
+      "doc_0133",
+      "doc_0135",
+      "doc_0137",
+      "doc_0177",
+      "doc_0184"
+    ],
+    "roads_traffic": [
+      "doc_0101",
+      "doc_0131",
+      "doc_0135",
+      "doc_0137",
+      "doc_0156",
+      "doc_0184"
+    ],
+    "waste_bins": [
+      "doc_0118"
+    ]
+  },
+  "documents": [
+    {
+      "doc_id": "doc_0001",
+      "title": "Hire-Agreement---Occasional-Hire-20210701.pdf",
+      "filename": "Hire-Agreement---Occasional-Hire-20210701.pdf",
+      "url": "https://clubrunner.blob.core.windows.net/00000010631/en-au/files/homepage/hall-hire-bookings-form/Hire-Agreement---Occasional-Hire-20210701.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Hire-Agreement---Occasional-Hire-20210701.pdf",
+      "search_tags": [
+        "hire",
+        "agreement",
+        "occasional",
+        "hire",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0002",
+      "title": "9c7607d9-4f75-3e64-9781-d04602ce5b1b_98-7aa011%20authorised.pdf",
+      "filename": "9c7607d9-4f75-3e64-9781-d04602ce5b1b_98-7aa011%20authorised.pdf",
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/9c7607d9-4f75-3e64-9781-d04602ce5b1b_98-7aa011%20authorised.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "9c7607d9-4f75-3e64-9781-d04602ce5b1b_98-7aa011%20authorised.pdf",
+      "search_tags": [
+        "authorised",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0003",
+      "title": "greater-bendigo-framework-of-historical-themes.pdf",
+      "filename": "greater-bendigo-framework-of-historical-themes.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/0c82256a-8cb8-482c-93cd-8ffafc49fedf/greater-bendigo-framework-of-historical-themes.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "greater-bendigo-framework-of-historical-themes.pdf",
+      "search_tags": [
+        "greater",
+        "bendigo",
+        "framework",
+        "historical",
+        "themes",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0004",
+      "title": "greater-bendigo-post-war-thematic-environmental-history-1945-to-1980.pdf",
+      "filename": "greater-bendigo-post-war-thematic-environmental-history-1945-to-1980.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/0c82256a-8cb8-482c-93cd-8ffafc49fedf/greater-bendigo-post-war-thematic-environmental-history-1945-to-1980.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "greater-bendigo-post-war-thematic-environmental-history-1945-to-1980.pdf",
+      "search_tags": [
+        "greater",
+        "bendigo",
+        "post",
+        "war",
+        "thematic",
+        "environmental",
+        "history",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0005",
+      "title": "greater-bendigo-thematic-environmental-history-aboriginal-history-final-report-june-2013.pdf",
+      "filename": "greater-bendigo-thematic-environmental-history-aboriginal-history-final-report-june-2013.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/0c82256a-8cb8-482c-93cd-8ffafc49fedf/greater-bendigo-thematic-environmental-history-aboriginal-history-final-report-june-2013.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "greater-bendigo-thematic-environmental-history-aboriginal-history-final-report-june-2013.pdf",
+      "search_tags": [
+        "greater",
+        "bendigo",
+        "thematic",
+        "environmental",
+        "history",
+        "aboriginal",
+        "history",
+        "final",
+        "report",
+        "june",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0006",
+      "title": "greater-bendigo-thematic-environmental-history-overview-report-june-2013.pdf",
+      "filename": "greater-bendigo-thematic-environmental-history-overview-report-june-2013.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/0c82256a-8cb8-482c-93cd-8ffafc49fedf/greater-bendigo-thematic-environmental-history-overview-report-june-2013.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "greater-bendigo-thematic-environmental-history-overview-report-june-2013.pdf",
+      "search_tags": [
+        "greater",
+        "bendigo",
+        "thematic",
+        "environmental",
+        "history",
+        "overview",
+        "report",
+        "june",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0007",
+      "title": "greater-bendigo-thematic-environmental-history-with-bibliography-june-2013.pdf",
+      "filename": "greater-bendigo-thematic-environmental-history-with-bibliography-june-2013.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/0c82256a-8cb8-482c-93cd-8ffafc49fedf/greater-bendigo-thematic-environmental-history-with-bibliography-june-2013.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "greater-bendigo-thematic-environmental-history-with-bibliography-june-2013.pdf",
+      "search_tags": [
+        "greater",
+        "bendigo",
+        "thematic",
+        "environmental",
+        "history",
+        "with",
+        "bibliography",
+        "june",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0008",
+      "title": "heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-argyle-to-mia-mia.pdf",
+      "filename": "heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-argyle-to-mia-mia.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/14d67674-9a65-4ca8-b3fd-973ec3229dfa/heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-argyle-to-mia-mia.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-argyle-to-mia-mia.pdf",
+      "search_tags": [
+        "heritage",
+        "citation",
+        "report",
+        "former",
+        "shires",
+        "mcivor",
+        "strathfieldsaye",
+        "vol",
+        "argyle",
+        "mia",
+        "mia",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0009",
+      "title": "heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-mount-camel-to-demolitions.pdf",
+      "filename": "heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-mount-camel-to-demolitions.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/14d67674-9a65-4ca8-b3fd-973ec3229dfa/heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-mount-camel-to-demolitions.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "heritage-citation-report-former-shires-of-mcivor-strathfieldsaye-vol-2-mount-camel-to-demolitions.pd",
+      "search_tags": [
+        "heritage",
+        "citation",
+        "report",
+        "former",
+        "shires",
+        "mcivor",
+        "strathfieldsaye",
+        "vol",
+        "mount",
+        "camel",
+        "demolitions",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0010",
+      "title": "heritage-study-stage-2-former-shires-of-mcivor-strathfieldsaye-volume-1-2009.pdf",
+      "filename": "heritage-study-stage-2-former-shires-of-mcivor-strathfieldsaye-volume-1-2009.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/14d67674-9a65-4ca8-b3fd-973ec3229dfa/heritage-study-stage-2-former-shires-of-mcivor-strathfieldsaye-volume-1-2009.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "heritage-study-stage-2-former-shires-of-mcivor-strathfieldsaye-volume-1-2009.pdf",
+      "search_tags": [
+        "heritage",
+        "study",
+        "stage",
+        "former",
+        "shires",
+        "mcivor",
+        "strathfieldsaye",
+        "volume",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0011",
+      "title": "heathcote-strathfieldsaye-heritage-study-volume-1-thematic-environmental-history.pdf",
+      "filename": "heathcote-strathfieldsaye-heritage-study-volume-1-thematic-environmental-history.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/433bb4c7-2680-4ea6-85fa-d0af72b2c5a8/heathcote-strathfieldsaye-heritage-study-volume-1-thematic-environmental-history.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "heathcote-strathfieldsaye-heritage-study-volume-1-thematic-environmental-history.pdf",
+      "search_tags": [
+        "heathcote",
+        "strathfieldsaye",
+        "heritage",
+        "study",
+        "volume",
+        "thematic",
+        "environmental",
+        "history",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0012",
+      "title": "heathcote-strathfieldsaye-volume-2-citations-pages-1-to-110.pdf",
+      "filename": "heathcote-strathfieldsaye-volume-2-citations-pages-1-to-110.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/433bb4c7-2680-4ea6-85fa-d0af72b2c5a8/heathcote-strathfieldsaye-volume-2-citations-pages-1-to-110.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "heathcote-strathfieldsaye-volume-2-citations-pages-1-to-110.pdf",
+      "search_tags": [
+        "heathcote",
+        "strathfieldsaye",
+        "volume",
+        "citations",
+        "pages",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0013",
+      "title": "heathcote-strathfieldsaye-volume-2-citations-pages-111-to-230.pdf",
+      "filename": "heathcote-strathfieldsaye-volume-2-citations-pages-111-to-230.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/433bb4c7-2680-4ea6-85fa-d0af72b2c5a8/heathcote-strathfieldsaye-volume-2-citations-pages-111-to-230.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "heathcote-strathfieldsaye-volume-2-citations-pages-111-to-230.pdf",
+      "search_tags": [
+        "heathcote",
+        "strathfieldsaye",
+        "volume",
+        "citations",
+        "pages",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0014",
+      "title": "heathcote-strathfieldsaye-volume-2-citations-pages-231-to-325.pdf",
+      "filename": "heathcote-strathfieldsaye-volume-2-citations-pages-231-to-325.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/433bb4c7-2680-4ea6-85fa-d0af72b2c5a8/heathcote-strathfieldsaye-volume-2-citations-pages-231-to-325.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "heathcote-strathfieldsaye-volume-2-citations-pages-231-to-325.pdf",
+      "search_tags": [
+        "heathcote",
+        "strathfieldsaye",
+        "volume",
+        "citations",
+        "pages",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0015",
+      "title": "eaglehawk-and-bendigo-heritage-study-recommendations-and-guidelines-vol-1-1993.pdf",
+      "filename": "eaglehawk-and-bendigo-heritage-study-recommendations-and-guidelines-vol-1-1993.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/4b2883a0-170e-4f5e-9e98-2b1156e4de31/eaglehawk-and-bendigo-heritage-study-recommendations-and-guidelines-vol-1-1993.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "eaglehawk-and-bendigo-heritage-study-recommendations-and-guidelines-vol-1-1993.pdf",
+      "search_tags": [
+        "eaglehawk",
+        "and",
+        "bendigo",
+        "heritage",
+        "study",
+        "recommendations",
+        "and",
+        "guidelines",
+        "vol",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0016",
+      "title": "eaglehawk-and-bendigo-heritage-study-volume-2-environmental-history.pdf",
+      "filename": "eaglehawk-and-bendigo-heritage-study-volume-2-environmental-history.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/4b2883a0-170e-4f5e-9e98-2b1156e4de31/eaglehawk-and-bendigo-heritage-study-volume-2-environmental-history.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "eaglehawk-and-bendigo-heritage-study-volume-2-environmental-history.pdf",
+      "search_tags": [
+        "eaglehawk",
+        "and",
+        "bendigo",
+        "heritage",
+        "study",
+        "volume",
+        "environmental",
+        "history",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0017",
+      "title": "eaglehawk-and-bendigo-heritage-study-volume-3-significant-areas.pdf",
+      "filename": "eaglehawk-and-bendigo-heritage-study-volume-3-significant-areas.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/4b2883a0-170e-4f5e-9e98-2b1156e4de31/eaglehawk-and-bendigo-heritage-study-volume-3-significant-areas.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "eaglehawk-and-bendigo-heritage-study-volume-3-significant-areas.pdf",
+      "search_tags": [
+        "eaglehawk",
+        "and",
+        "bendigo",
+        "heritage",
+        "study",
+        "volume",
+        "significant",
+        "areas",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0018",
+      "title": "eaglehawk-and-bendigo-heritage-study-volume-4-significant-sites-citations.pdf",
+      "filename": "eaglehawk-and-bendigo-heritage-study-volume-4-significant-sites-citations.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/4b2883a0-170e-4f5e-9e98-2b1156e4de31/eaglehawk-and-bendigo-heritage-study-volume-4-significant-sites-citations.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "eaglehawk-and-bendigo-heritage-study-volume-4-significant-sites-citations.pdf",
+      "search_tags": [
+        "eaglehawk",
+        "and",
+        "bendigo",
+        "heritage",
+        "study",
+        "volume",
+        "significant",
+        "sites",
+        "citations",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0019",
+      "title": "eaglehawk-and-bendigo-heritage-study-volume-5-site-schedule.pdf",
+      "filename": "eaglehawk-and-bendigo-heritage-study-volume-5-site-schedule.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/4b2883a0-170e-4f5e-9e98-2b1156e4de31/eaglehawk-and-bendigo-heritage-study-volume-5-site-schedule.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "eaglehawk-and-bendigo-heritage-study-volume-5-site-schedule.pdf",
+      "search_tags": [
+        "eaglehawk",
+        "and",
+        "bendigo",
+        "heritage",
+        "study",
+        "volume",
+        "site",
+        "schedule",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0020",
+      "title": "ironbark-heritage-study-2010-volume-1.pdf",
+      "filename": "ironbark-heritage-study-2010-volume-1.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/73690091-d579-4825-aecc-8c97ec26373a/ironbark-heritage-study-2010-volume-1.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "ironbark-heritage-study-2010-volume-1.pdf",
+      "search_tags": [
+        "ironbark",
+        "heritage",
+        "study",
+        "volume",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0021",
+      "title": "ironbark-heritage-study-2010-volume-2-citations.pdf",
+      "filename": "ironbark-heritage-study-2010-volume-2-citations.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/73690091-d579-4825-aecc-8c97ec26373a/ironbark-heritage-study-2010-volume-2-citations.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "ironbark-heritage-study-2010-volume-2-citations.pdf",
+      "search_tags": [
+        "ironbark",
+        "heritage",
+        "study",
+        "volume",
+        "citations",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0022",
+      "title": "bendigo-city-centre-heritage-study-stage-1-volume-2-individually-significant-places.pdf",
+      "filename": "bendigo-city-centre-heritage-study-stage-1-volume-2-individually-significant-places.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/79ff59aa-e5e8-48cc-b437-42884432d112/bendigo-city-centre-heritage-study-stage-1-volume-2-individually-significant-places.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "bendigo-city-centre-heritage-study-stage-1-volume-2-individually-significant-places.pdf",
+      "search_tags": [
+        "bendigo",
+        "city",
+        "centre",
+        "heritage",
+        "study",
+        "stage",
+        "volume",
+        "individually",
+        "significant",
+        "places",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0023",
+      "title": "draft-marong-district-heritage-study-stage-one-report-1994.pdf",
+      "filename": "draft-marong-district-heritage-study-stage-one-report-1994.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/7f57064c-217d-42bc-80f8-4f9daea59042/draft-marong-district-heritage-study-stage-one-report-1994.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "draft-marong-district-heritage-study-stage-one-report-1994.pdf",
+      "search_tags": [
+        "draft",
+        "marong",
+        "district",
+        "heritage",
+        "study",
+        "stage",
+        "one",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0024",
+      "title": "marong-heritage-study-1999.pdf",
+      "filename": "marong-heritage-study-1999.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/7f57064c-217d-42bc-80f8-4f9daea59042/marong-heritage-study-1999.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "marong-heritage-study-1999.pdf",
+      "search_tags": [
+        "marong",
+        "heritage",
+        "study",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0025",
+      "title": "marong-heritage-study-general-heritage-places.pdf",
+      "filename": "marong-heritage-study-general-heritage-places.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/7f57064c-217d-42bc-80f8-4f9daea59042/marong-heritage-study-general-heritage-places.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "marong-heritage-study-general-heritage-places.pdf",
+      "search_tags": [
+        "marong",
+        "heritage",
+        "study",
+        "general",
+        "heritage",
+        "places",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0026",
+      "title": "marong-heritage-study-index-of-heritage-sites.pdf",
+      "filename": "marong-heritage-study-index-of-heritage-sites.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/7f57064c-217d-42bc-80f8-4f9daea59042/marong-heritage-study-index-of-heritage-sites.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "marong-heritage-study-index-of-heritage-sites.pdf",
+      "search_tags": [
+        "marong",
+        "heritage",
+        "study",
+        "index",
+        "heritage",
+        "sites",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0027",
+      "title": "heritage-policy-citations-review-vol-1-2011.pdf",
+      "filename": "heritage-policy-citations-review-vol-1-2011.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/d10463b0-3866-4e37-b1da-8d5fcbfa7666/heritage-policy-citations-review-vol-1-2011.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "heritage-policy-citations-review-vol-1-2011.pdf",
+      "search_tags": [
+        "heritage",
+        "policy",
+        "citations",
+        "review",
+        "vol",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0028",
+      "title": "golden-square-heritage-study-stage-2-volumes-1-and-2.pdf",
+      "filename": "golden-square-heritage-study-stage-2-volumes-1-and-2.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/d4fb7b4a-26c6-46ab-94e5-b468ddd89d73/golden-square-heritage-study-stage-2-volumes-1-and-2.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "golden-square-heritage-study-stage-2-volumes-1-and-2.pdf",
+      "search_tags": [
+        "golden",
+        "square",
+        "heritage",
+        "study",
+        "stage",
+        "volumes",
+        "and",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0029",
+      "title": "white-hills-and-east-bendigo-heritage-study-stage-2-2014.pdf",
+      "filename": "white-hills-and-east-bendigo-heritage-study-stage-2-2014.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/e714ea10-858e-48dc-a4cb-d4f9e645ad6f/white-hills-and-east-bendigo-heritage-study-stage-2-2014.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "white-hills-and-east-bendigo-heritage-study-stage-2-2014.pdf",
+      "search_tags": [
+        "white",
+        "hills",
+        "and",
+        "east",
+        "bendigo",
+        "heritage",
+        "study",
+        "stage",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0030",
+      "title": "white-hills-and-east-bendigo-heritage-study-vol-1-2016.pdf",
+      "filename": "white-hills-and-east-bendigo-heritage-study-vol-1-2016.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/e714ea10-858e-48dc-a4cb-d4f9e645ad6f/white-hills-and-east-bendigo-heritage-study-vol-1-2016.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "white-hills-and-east-bendigo-heritage-study-vol-1-2016.pdf",
+      "search_tags": [
+        "white",
+        "hills",
+        "and",
+        "east",
+        "bendigo",
+        "heritage",
+        "study",
+        "vol",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0031",
+      "title": "white-hills-and-east-bendigo-heritage-study-vol-2-2016.pdf",
+      "filename": "white-hills-and-east-bendigo-heritage-study-vol-2-2016.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/heritage/e714ea10-858e-48dc-a4cb-d4f9e645ad6f/white-hills-and-east-bendigo-heritage-study-vol-2-2016.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "white-hills-and-east-bendigo-heritage-study-vol-2-2016.pdf",
+      "search_tags": [
+        "white",
+        "hills",
+        "and",
+        "east",
+        "bendigo",
+        "heritage",
+        "study",
+        "vol",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0032",
+      "title": "early-years-workforce-plan.pdf",
+      "filename": "early-years-workforce-plan.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/publications/fb1b1418-febc-47a2-96ca-b64297078bdb/early-years-workforce-plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "early-years-workforce-plan.pdf",
+      "search_tags": [
+        "early",
+        "years",
+        "workforce",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0033",
+      "title": "kindergarten-infrastructure-and-services-plan-city-of-greater-bendigo.pdf",
+      "filename": "kindergarten-infrastructure-and-services-plan-city-of-greater-bendigo.pdf",
+      "url": "https://public.bendigo.vic.gov.au/file/publications/fb1b1418-febc-47a2-96ca-b64297078bdb/kindergarten-infrastructure-and-services-plan-city-of-greater-bendigo.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "kindergarten-infrastructure-and-services-plan-city-of-greater-bendigo.pdf",
+      "search_tags": [
+        "kindergarten",
+        "infrastructure",
+        "and",
+        "services",
+        "plan",
+        "city",
+        "greater",
+        "bendigo",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0034",
+      "title": "City-Greater-Bendigo-Change-Ownership-Animal-Registration-Form.pdf",
+      "filename": "City-Greater-Bendigo-Change-Ownership-Animal-Registration-Form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-Greater-Bendigo-Change-Ownership-Animal-Registration-Form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Change-Ownership-Animal-Registration-Form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "change",
+        "ownership",
+        "animal",
+        "registration",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0035",
+      "title": "City-Greater-Bendigo-Domestic-Animals-Act-S25-S26-Orders.pdf",
+      "filename": "City-Greater-Bendigo-Domestic-Animals-Act-S25-S26-Orders.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-Greater-Bendigo-Domestic-Animals-Act-S25-S26-Orders.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Domestic-Animals-Act-S25-S26-Orders.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "domestic",
+        "animals",
+        "act",
+        "orders",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0036",
+      "title": "City-Greater-Bendigo-Film-Permit-Application-to-film.pdf",
+      "filename": "City-Greater-Bendigo-Film-Permit-Application-to-film.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-Greater-Bendigo-Film-Permit-Application-to-film.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Film-Permit-Application-to-film.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "film",
+        "permit",
+        "application",
+        "film",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0037",
+      "title": "City-Greater-Bendigo-Guidelines-Presenting-Councillors-Directors.pdf",
+      "filename": "City-Greater-Bendigo-Guidelines-Presenting-Councillors-Directors.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-Greater-Bendigo-Guidelines-Presenting-Councillors-Directors.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Guidelines-Presenting-Councillors-Directors.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "guidelines",
+        "presenting",
+        "councillors",
+        "directors",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0038",
+      "title": "City-of-Greater-Bendigo-Annual-Report-2021-2022.pdf",
+      "filename": "City-of-Greater-Bendigo-Annual-Report-2021-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-of-Greater-Bendigo-Annual-Report-2021-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-of-Greater-Bendigo-Annual-Report-2021-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "annual",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0039",
+      "title": "City-of-Greater-Bendigo-Budget-2022-2023.pdf",
+      "filename": "City-of-Greater-Bendigo-Budget-2022-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-of-Greater-Bendigo-Budget-2022-2023.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-of-Greater-Bendigo-Budget-2022-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "budget",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0040",
+      "title": "City-of-Greater-Bendigo-Financial-Plan-2021-2031.pdf",
+      "filename": "City-of-Greater-Bendigo-Financial-Plan-2021-2031.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-of-Greater-Bendigo-Financial-Plan-2021-2031.pdf",
+      "sections": [
+        "governance_contact",
+        "financials",
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Financial-Plan-2021-2031.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "financial",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0041",
+      "title": "City-of-Greater-Bendigo-Park-and-Walk-map.pdf",
+      "filename": "City-of-Greater-Bendigo-Park-and-Walk-map.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-of-Greater-Bendigo-Park-and-Walk-map.pdf",
+      "sections": [
+        "governance_contact",
+        "recreation_sport"
+      ],
+      "summary": "City-of-Greater-Bendigo-Park-and-Walk-map.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "park",
+        "and",
+        "walk",
+        "map",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0042",
+      "title": "City-of-Greater-Bendigo-Revenue-Rating-Plan-2021-2025.pdf",
+      "filename": "City-of-Greater-Bendigo-Revenue-Rating-Plan-2021-2025.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/City-of-Greater-Bendigo-Revenue-Rating-Plan-2021-2025.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Revenue-Rating-Plan-2021-2025.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "revenue",
+        "rating",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0043",
+      "title": "Walking-Railway-Stations-Bendigo.pdf",
+      "filename": "Walking-Railway-Stations-Bendigo.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/Walking-Railway-Stations-Bendigo.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Walking-Railway-Stations-Bendigo.pdf",
+      "search_tags": [
+        "walking",
+        "railway",
+        "stations",
+        "bendigo",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0044",
+      "title": "Walking-Railway-Stations-Eaglehawk.pdf",
+      "filename": "Walking-Railway-Stations-Eaglehawk.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/Walking-Railway-Stations-Eaglehawk.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Walking-Railway-Stations-Eaglehawk.pdf",
+      "search_tags": [
+        "walking",
+        "railway",
+        "stations",
+        "eaglehawk",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0045",
+      "title": "Walking-Railway-Stations-Epsom.pdf",
+      "filename": "Walking-Railway-Stations-Epsom.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/Walking-Railway-Stations-Epsom.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Walking-Railway-Stations-Epsom.pdf",
+      "search_tags": [
+        "walking",
+        "railway",
+        "stations",
+        "epsom",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0046",
+      "title": "Walking-Railway-Stations-Kangaroo-Flat.pdf",
+      "filename": "Walking-Railway-Stations-Kangaroo-Flat.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-05/Walking-Railway-Stations-Kangaroo-Flat.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Walking-Railway-Stations-Kangaroo-Flat.pdf",
+      "search_tags": [
+        "walking",
+        "railway",
+        "stations",
+        "kangaroo",
+        "flat",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0047",
+      "title": "A-visit-to-Dudley-House-Social-Story.pdf",
+      "filename": "A-visit-to-Dudley-House-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/A-visit-to-Dudley-House-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "A-visit-to-Dudley-House-Social-Story.pdf",
+      "search_tags": [
+        "visit",
+        "dudley",
+        "house",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0048",
+      "title": "A-visit-to-The-Capital-Social-Story.pdf",
+      "filename": "A-visit-to-The-Capital-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/A-visit-to-The-Capital-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "A-visit-to-The-Capital-Social-Story.pdf",
+      "search_tags": [
+        "visit",
+        "the",
+        "capital",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0049",
+      "title": "Active-and-Healthy-Greater-Bendigo-Framework-2022.pdf",
+      "filename": "Active-and-Healthy-Greater-Bendigo-Framework-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Active-and-Healthy-Greater-Bendigo-Framework-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "Active-and-Healthy-Greater-Bendigo-Framework-2022.pdf",
+      "search_tags": [
+        "active",
+        "and",
+        "healthy",
+        "greater",
+        "bendigo",
+        "framework",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0050",
+      "title": "Allergen-awareness-checklist.pdf",
+      "filename": "Allergen-awareness-checklist.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Allergen-awareness-checklist.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Allergen-awareness-checklist.pdf",
+      "search_tags": [
+        "allergen",
+        "awareness",
+        "checklist",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0051",
+      "title": "Bendigo-Emergency-Relief-Centre-Social-Story.pdf",
+      "filename": "Bendigo-Emergency-Relief-Centre-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Bendigo-Emergency-Relief-Centre-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Bendigo-Emergency-Relief-Centre-Social-Story.pdf",
+      "search_tags": [
+        "bendigo",
+        "emergency",
+        "relief",
+        "centre",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0052",
+      "title": "Bendigo-Library-Access-Key.pdf",
+      "filename": "Bendigo-Library-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Bendigo-Library-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Bendigo-Library-Access-Key.pdf",
+      "search_tags": [
+        "bendigo",
+        "library",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0053",
+      "title": "Bendigo-Library-Social-Story.pdf",
+      "filename": "Bendigo-Library-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Bendigo-Library-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Bendigo-Library-Social-Story.pdf",
+      "search_tags": [
+        "bendigo",
+        "library",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0054",
+      "title": "City-Greater-Bendigo-Aboriginal-Torres-Strait-Islander-Protocols-Guide-2023.pdf",
+      "filename": "City-Greater-Bendigo-Aboriginal-Torres-Strait-Islander-Protocols-Guide-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Aboriginal-Torres-Strait-Islander-Protocols-Guide-2023.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Aboriginal-Torres-Strait-Islander-Protocols-Guide-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "aboriginal",
+        "torres",
+        "strait",
+        "islander",
+        "protocols",
+        "guide",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0055",
+      "title": "City-Greater-Bendigo-Annual-Environment-Report-2021-2022.pdf",
+      "filename": "City-Greater-Bendigo-Annual-Environment-Report-2021-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Annual-Environment-Report-2021-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Annual-Environment-Report-2021-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "annual",
+        "environment",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0056",
+      "title": "City-Greater-Bendigo-Booking-maps-parks-open-spaces-2022.pdf",
+      "filename": "City-Greater-Bendigo-Booking-maps-parks-open-spaces-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Booking-maps-parks-open-spaces-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "recreation_sport"
+      ],
+      "summary": "City-Greater-Bendigo-Booking-maps-parks-open-spaces-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "booking",
+        "maps",
+        "parks",
+        "open",
+        "spaces",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0057",
+      "title": "City-Greater-Bendigo-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "filename": "City-Greater-Bendigo-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "climate",
+        "change",
+        "environment",
+        "strategy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0058",
+      "title": "City-Greater-Bendigo-Community-Local-Law.pdf",
+      "filename": "City-Greater-Bendigo-Community-Local-Law.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Community-Local-Law.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Community-Local-Law.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "community",
+        "local",
+        "law",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0059",
+      "title": "City-Greater-Bendigo-Community-guide-to-place-interpretation.pdf",
+      "filename": "City-Greater-Bendigo-Community-guide-to-place-interpretation.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Community-guide-to-place-interpretation.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Community-guide-to-place-interpretation.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "community",
+        "guide",
+        "place",
+        "interpretation",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0060",
+      "title": "City-Greater-Bendigo-Construction-Fitout-Food-Premises-Guidelines.pdf",
+      "filename": "City-Greater-Bendigo-Construction-Fitout-Food-Premises-Guidelines.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Construction-Fitout-Food-Premises-Guidelines.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "City-Greater-Bendigo-Construction-Fitout-Food-Premises-Guidelines.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "construction",
+        "fitout",
+        "food",
+        "premises",
+        "guidelines",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0061",
+      "title": "City-Greater-Bendigo-Disability-Inclusion-Committee-Terms-of-Reference.pdf",
+      "filename": "City-Greater-Bendigo-Disability-Inclusion-Committee-Terms-of-Reference.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Disability-Inclusion-Committee-Terms-of-Reference.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Disability-Inclusion-Committee-Terms-of-Reference.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "disability",
+        "inclusion",
+        "committee",
+        "terms",
+        "reference",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0062",
+      "title": "City-Greater-Bendigo-Economic-Devlopment-Strategy-2020-2030.pdf",
+      "filename": "City-Greater-Bendigo-Economic-Devlopment-Strategy-2020-2030.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Economic-Devlopment-Strategy-2020-2030.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Economic-Devlopment-Strategy-2020-2030.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "economic",
+        "devlopment",
+        "strategy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0063",
+      "title": "City-Greater-Bendigo-Get-Moving-Healthy-Active-Ageing-Guide.pdf",
+      "filename": "City-Greater-Bendigo-Get-Moving-Healthy-Active-Ageing-Guide.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Get-Moving-Healthy-Active-Ageing-Guide.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "City-Greater-Bendigo-Get-Moving-Healthy-Active-Ageing-Guide.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "get",
+        "moving",
+        "healthy",
+        "active",
+        "ageing",
+        "guide",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0064",
+      "title": "City-Greater-Bendigo-Greening-Greater-Bendigo-Strategy-2020-2070.pdf",
+      "filename": "City-Greater-Bendigo-Greening-Greater-Bendigo-Strategy-2020-2070.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Greening-Greater-Bendigo-Strategy-2020-2070.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Greening-Greater-Bendigo-Strategy-2020-2070.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "greening",
+        "greater",
+        "bendigo",
+        "strategy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0065",
+      "title": "City-Greater-Bendigo-Greening-Greater-Bendigo-Year-1-Report.pdf",
+      "filename": "City-Greater-Bendigo-Greening-Greater-Bendigo-Year-1-Report.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Greening-Greater-Bendigo-Year-1-Report.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Greening-Greater-Bendigo-Year-1-Report.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "greening",
+        "greater",
+        "bendigo",
+        "year",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0066",
+      "title": "City-Greater-Bendigo-Greening-Greater-Bendigo-Year-2-Report.pdf",
+      "filename": "City-Greater-Bendigo-Greening-Greater-Bendigo-Year-2-Report.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Greening-Greater-Bendigo-Year-2-Report.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Greening-Greater-Bendigo-Year-2-Report.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "greening",
+        "greater",
+        "bendigo",
+        "year",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0067",
+      "title": "City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_0.pdf",
+      "filename": "City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_0.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_0.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_0.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "gurri",
+        "wanyarra",
+        "wellbeing",
+        "centre",
+        "aquatic",
+        "site",
+        "map",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0068",
+      "title": "City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_1.pdf",
+      "filename": "City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_1.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_1.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Gurri-Wanyarra-Wellbeing-Centre-Aquatic-Site-Map_1.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "gurri",
+        "wanyarra",
+        "wellbeing",
+        "centre",
+        "aquatic",
+        "site",
+        "map",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0069",
+      "title": "City-Greater-Bendigo-Local-Law-10-Administration.pdf",
+      "filename": "City-Greater-Bendigo-Local-Law-10-Administration.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Local-Law-10-Administration.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Local-Law-10-Administration.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "local",
+        "law",
+        "administration",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0070",
+      "title": "City-Greater-Bendigo-Outdoor-Dining-Code-of-Practice.pdf",
+      "filename": "City-Greater-Bendigo-Outdoor-Dining-Code-of-Practice.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Outdoor-Dining-Code-of-Practice.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Outdoor-Dining-Code-of-Practice.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "outdoor",
+        "dining",
+        "code",
+        "practice",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0071",
+      "title": "City-Greater-Bendigo-Outdoor-Street-Trading-Fact-Sheet.pdf",
+      "filename": "City-Greater-Bendigo-Outdoor-Street-Trading-Fact-Sheet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Outdoor-Street-Trading-Fact-Sheet.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Outdoor-Street-Trading-Fact-Sheet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "outdoor",
+        "street",
+        "trading",
+        "fact",
+        "sheet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0072",
+      "title": "City-Greater-Bendigo-Summary-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "filename": "City-Greater-Bendigo-Summary-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Summary-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Summary-Climate-Change-Environment-Strategy-2021-2026.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "summary",
+        "climate",
+        "change",
+        "environment",
+        "strategy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0073",
+      "title": "City-Greater-Bendigo-Third-party-consent-form.pdf",
+      "filename": "City-Greater-Bendigo-Third-party-consent-form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-Greater-Bendigo-Third-party-consent-form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Third-party-consent-form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "third",
+        "party",
+        "consent",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0074",
+      "title": "City-of-Greater-Bendigo-Disability-Inclusion-Reference-Committee-Terms-of-Reference-Easy-English.pdf",
+      "filename": "City-of-Greater-Bendigo-Disability-Inclusion-Reference-Committee-Terms-of-Reference-Easy-English.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-of-Greater-Bendigo-Disability-Inclusion-Reference-Committee-Terms-of-Reference-Easy-English.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Disability-Inclusion-Reference-Committee-Terms-of-Reference-Easy-English.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "disability",
+        "inclusion",
+        "reference",
+        "committee",
+        "terms",
+        "reference",
+        "easy",
+        "english",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0075",
+      "title": "City-of-Greater-Bendigo-Operator-Owner-Onus-Form.pdf",
+      "filename": "City-of-Greater-Bendigo-Operator-Owner-Onus-Form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/City-of-Greater-Bendigo-Operator-Owner-Onus-Form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-of-Greater-Bendigo-Operator-Owner-Onus-Form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "operator",
+        "owner",
+        "onus",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0076",
+      "title": "Department-of-Home-Affairs-Form-1404.pdf",
+      "filename": "Department-of-Home-Affairs-Form-1404.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Department-of-Home-Affairs-Form-1404.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "Department-of-Home-Affairs-Form-1404.pdf",
+      "search_tags": [
+        "department",
+        "home",
+        "affairs",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0077",
+      "title": "Dudley-House-Access-Key.pdf",
+      "filename": "Dudley-House-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Dudley-House-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Dudley-House-Access-Key.pdf",
+      "search_tags": [
+        "dudley",
+        "house",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0078",
+      "title": "Greening-Greater-Bendigo-Year-3-Report.pdf",
+      "filename": "Greening-Greater-Bendigo-Year-3-Report.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Greening-Greater-Bendigo-Year-3-Report.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Greening-Greater-Bendigo-Year-3-Report.pdf",
+      "search_tags": [
+        "greening",
+        "greater",
+        "bendigo",
+        "year",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0079",
+      "title": "Gurri-Wanyarra-Wellbeing-Centre-Access-Key.pdf",
+      "filename": "Gurri-Wanyarra-Wellbeing-Centre-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Gurri-Wanyarra-Wellbeing-Centre-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Gurri-Wanyarra-Wellbeing-Centre-Access-Key.pdf",
+      "search_tags": [
+        "gurri",
+        "wanyarra",
+        "wellbeing",
+        "centre",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0080",
+      "title": "Interpreter-Services-Eligible-Brochure.pdf",
+      "filename": "Interpreter-Services-Eligible-Brochure.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Interpreter-Services-Eligible-Brochure.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Interpreter-Services-Eligible-Brochure.pdf",
+      "search_tags": [
+        "interpreter",
+        "services",
+        "eligible",
+        "brochure",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0081",
+      "title": "Interpreter-Services-Ineligible-Businesses-Brochure.pdf",
+      "filename": "Interpreter-Services-Ineligible-Businesses-Brochure.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Interpreter-Services-Ineligible-Businesses-Brochure.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Interpreter-Services-Ineligible-Businesses-Brochure.pdf",
+      "search_tags": [
+        "interpreter",
+        "services",
+        "ineligible",
+        "businesses",
+        "brochure",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0082",
+      "title": "Kangaroo-Flat-Library-Access-Key.pdf",
+      "filename": "Kangaroo-Flat-Library-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Kangaroo-Flat-Library-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Kangaroo-Flat-Library-Access-Key.pdf",
+      "search_tags": [
+        "kangaroo",
+        "flat",
+        "library",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0083",
+      "title": "Kangaroo-Flat-Library-Social-Story.pdf",
+      "filename": "Kangaroo-Flat-Library-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Kangaroo-Flat-Library-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Kangaroo-Flat-Library-Social-Story.pdf",
+      "search_tags": [
+        "kangaroo",
+        "flat",
+        "library",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0084",
+      "title": "The-Capital-Access-Key.pdf",
+      "filename": "The-Capital-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/The-Capital-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "The-Capital-Access-Key.pdf",
+      "search_tags": [
+        "the",
+        "capital",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0085",
+      "title": "The-Engine-Room-Access-Key.pdf",
+      "filename": "The-Engine-Room-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/The-Engine-Room-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "The-Engine-Room-Access-Key.pdf",
+      "search_tags": [
+        "the",
+        "engine",
+        "room",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0086",
+      "title": "Ulumbarra-Theatre-Access-Key.pdf",
+      "filename": "Ulumbarra-Theatre-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-06/Ulumbarra-Theatre-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Ulumbarra-Theatre-Access-Key.pdf",
+      "search_tags": [
+        "ulumbarra",
+        "theatre",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0087",
+      "title": "Bendigo-Airport-Boundary-Maps.pdf",
+      "filename": "Bendigo-Airport-Boundary-Maps.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/Bendigo-Airport-Boundary-Maps.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Bendigo-Airport-Boundary-Maps.pdf",
+      "search_tags": [
+        "bendigo",
+        "airport",
+        "boundary",
+        "maps",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0088",
+      "title": "City-Greater-Bendigo-Aquatic%20Facilities-health-requirements-fact-sheet.pdf",
+      "filename": "City-Greater-Bendigo-Aquatic%20Facilities-health-requirements-fact-sheet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Aquatic%20Facilities-health-requirements-fact-sheet.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "City-Greater-Bendigo-Aquatic%20Facilities-health-requirements-fact-sheet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "aquatic",
+        "facilities",
+        "health",
+        "requirements",
+        "fact",
+        "sheet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0089",
+      "title": "City-Greater-Bendigo-Building-Resilience-Making-Homes-Climate-Ready.pdf",
+      "filename": "City-Greater-Bendigo-Building-Resilience-Making-Homes-Climate-Ready.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Building-Resilience-Making-Homes-Climate-Ready.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building"
+      ],
+      "summary": "City-Greater-Bendigo-Building-Resilience-Making-Homes-Climate-Ready.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "building",
+        "resilience",
+        "making",
+        "homes",
+        "climate",
+        "ready",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0090",
+      "title": "City-Greater-Bendigo-Communication-Images.pdf",
+      "filename": "City-Greater-Bendigo-Communication-Images.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Communication-Images.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Communication-Images.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "communication",
+        "images",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0091",
+      "title": "City-Greater-Bendigo-Emergency-animal-welfare-plan-2022.pdf",
+      "filename": "City-Greater-Bendigo-Emergency-animal-welfare-plan-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Emergency-animal-welfare-plan-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Emergency-animal-welfare-plan-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "emergency",
+        "animal",
+        "welfare",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0092",
+      "title": "City-Greater-Bendigo-Integrated-Municipal-Emergency-Management-Plan-2023.pdf",
+      "filename": "City-Greater-Bendigo-Integrated-Municipal-Emergency-Management-Plan-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Integrated-Municipal-Emergency-Management-Plan-2023.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Integrated-Municipal-Emergency-Management-Plan-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "integrated",
+        "municipal",
+        "emergency",
+        "management",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0093",
+      "title": "City-Greater-Bendigo-January-26-Statement-of-Intent.pdf",
+      "filename": "City-Greater-Bendigo-January-26-Statement-of-Intent.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-January-26-Statement-of-Intent.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-January-26-Statement-of-Intent.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "january",
+        "statement",
+        "intent",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0094",
+      "title": "City-Greater-Bendigo-Loddon-Mallee-Temporary-Food-Premises-Guidelines.pdf",
+      "filename": "City-Greater-Bendigo-Loddon-Mallee-Temporary-Food-Premises-Guidelines.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Loddon-Mallee-Temporary-Food-Premises-Guidelines.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "City-Greater-Bendigo-Loddon-Mallee-Temporary-Food-Premises-Guidelines.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "loddon",
+        "mallee",
+        "temporary",
+        "food",
+        "premises",
+        "guidelines",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0095",
+      "title": "City-Greater-Bendigo-Northern%20-Victorian-Integrated-Pandemic-Plan-2022.pdf",
+      "filename": "City-Greater-Bendigo-Northern%20-Victorian-Integrated-Pandemic-Plan-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Northern%20-Victorian-Integrated-Pandemic-Plan-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Northern%20-Victorian-Integrated-Pandemic-Plan-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "northern",
+        "victorian",
+        "integrated",
+        "pandemic",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0096",
+      "title": "City-Greater-Bendigo-Protection-Work-Notice-Form-3-2017.pdf",
+      "filename": "City-Greater-Bendigo-Protection-Work-Notice-Form-3-2017.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Protection-Work-Notice-Form-3-2017.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Protection-Work-Notice-Form-3-2017.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "protection",
+        "work",
+        "notice",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0097",
+      "title": "City-Greater-Bendigo-Protection-Work-Response-Notice-Form-4-2017.pdf",
+      "filename": "City-Greater-Bendigo-Protection-Work-Response-Notice-Form-4-2017.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Protection-Work-Response-Notice-Form-4-2017.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Protection-Work-Response-Notice-Form-4-2017.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "protection",
+        "work",
+        "response",
+        "notice",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0098",
+      "title": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Consultancy-construction.pdf",
+      "filename": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Consultancy-construction.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Consultancy-construction.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Consultancy-construction.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "purchase",
+        "order",
+        "terms",
+        "conditions",
+        "consultancy",
+        "construction",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0099",
+      "title": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Minor-Works.pdf",
+      "filename": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Minor-Works.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Minor-Works.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Minor-Works.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "purchase",
+        "order",
+        "terms",
+        "conditions",
+        "minor",
+        "works",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0100",
+      "title": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Services-one-off.pdf",
+      "filename": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Services-one-off.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Services-one-off.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions-Services-one-off.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "purchase",
+        "order",
+        "terms",
+        "conditions",
+        "services",
+        "one",
+        "off",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0101",
+      "title": "City-Greater-Bendigo-Road-Management-Plan-Version-4-November-2022.pdf",
+      "filename": "City-Greater-Bendigo-Road-Management-Plan-Version-4-November-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-Road-Management-Plan-Version-4-November-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "roads_traffic",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Road-Management-Plan-Version-4-November-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "road",
+        "management",
+        "plan",
+        "version",
+        "november",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0102",
+      "title": "City-Greater-Bendigo-social-storybooklet-bushfire-Oct-2020.pdf",
+      "filename": "City-Greater-Bendigo-social-storybooklet-bushfire-Oct-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-social-storybooklet-bushfire-Oct-2020.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-social-storybooklet-bushfire-Oct-2020.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "social",
+        "storybooklet",
+        "bushfire",
+        "oct",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0103",
+      "title": "City-Greater-Bendigo-social-storybooklet-flood-Oct-2020.pdf",
+      "filename": "City-Greater-Bendigo-social-storybooklet-flood-Oct-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-social-storybooklet-flood-Oct-2020.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-social-storybooklet-flood-Oct-2020.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "social",
+        "storybooklet",
+        "flood",
+        "oct",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0104",
+      "title": "City-Greater-Bendigo-social-storybooklet-grassfire-Oct-2020.pdf",
+      "filename": "City-Greater-Bendigo-social-storybooklet-grassfire-Oct-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-social-storybooklet-grassfire-Oct-2020.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-social-storybooklet-grassfire-Oct-2020.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "social",
+        "storybooklet",
+        "grassfire",
+        "oct",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0105",
+      "title": "City-Greater-Bendigo-social-storybooklet-heatwave-Oct-2020.pdf",
+      "filename": "City-Greater-Bendigo-social-storybooklet-heatwave-Oct-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-social-storybooklet-heatwave-Oct-2020.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-social-storybooklet-heatwave-Oct-2020.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "social",
+        "storybooklet",
+        "heatwave",
+        "oct",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0106",
+      "title": "City-Greater-Bendigo-social-storybooklet-storm-Oct-2020.pdf",
+      "filename": "City-Greater-Bendigo-social-storybooklet-storm-Oct-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-Greater-Bendigo-social-storybooklet-storm-Oct-2020.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-social-storybooklet-storm-Oct-2020.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "social",
+        "storybooklet",
+        "storm",
+        "oct",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0107",
+      "title": "City-of-Greater-Bendigo-Nature-Strip-Policy-2022.pdf",
+      "filename": "City-of-Greater-Bendigo-Nature-Strip-Policy-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/City-of-Greater-Bendigo-Nature-Strip-Policy-2022.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Nature-Strip-Policy-2022.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "nature",
+        "strip",
+        "policy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0108",
+      "title": "Northern-Victorian-Emergency-Management-Cluster-Heatwave-Plan-2019.pdf",
+      "filename": "Northern-Victorian-Emergency-Management-Cluster-Heatwave-Plan-2019.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-07/Northern-Victorian-Emergency-Management-Cluster-Heatwave-Plan-2019.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Northern-Victorian-Emergency-Management-Cluster-Heatwave-Plan-2019.pdf",
+      "search_tags": [
+        "northern",
+        "victorian",
+        "emergency",
+        "management",
+        "cluster",
+        "heatwave",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0109",
+      "title": "CIty-of-Greater-Bendigo-Healthy-Recipes-Book.pdf",
+      "filename": "CIty-of-Greater-Bendigo-Healthy-Recipes-Book.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/CIty-of-Greater-Bendigo-Healthy-Recipes-Book.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "CIty-of-Greater-Bendigo-Healthy-Recipes-Book.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "healthy",
+        "recipes",
+        "book",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0110",
+      "title": "City-Greater-Bendigo-Application-for-Planning-permit-form.pdf",
+      "filename": "City-Greater-Bendigo-Application-for-Planning-permit-form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Application-for-Planning-permit-form.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Application-for-Planning-permit-form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "application",
+        "for",
+        "planning",
+        "permit",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0111",
+      "title": "City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol1.pdf",
+      "filename": "City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol1.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol1.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol1.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "botanic",
+        "gardens",
+        "master",
+        "plan",
+        "vol",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0112",
+      "title": "City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol2.pdf",
+      "filename": "City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol2.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol2.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Botanic-Gardens-Master-Plan-Vol2.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "botanic",
+        "gardens",
+        "master",
+        "plan",
+        "vol",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0113",
+      "title": "City-Greater-Bendigo-CARE-Partnership-Statement-Commitment.pdf",
+      "filename": "City-Greater-Bendigo-CARE-Partnership-Statement-Commitment.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-CARE-Partnership-Statement-Commitment.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-CARE-Partnership-Statement-Commitment.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "care",
+        "partnership",
+        "statement",
+        "commitment",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0114",
+      "title": "City-Greater-Bendigo-Certificate-of-Compliance-s97N-application-form.pdf",
+      "filename": "City-Greater-Bendigo-Certificate-of-Compliance-s97N-application-form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Certificate-of-Compliance-s97N-application-form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Certificate-of-Compliance-s97N-application-form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "certificate",
+        "compliance",
+        "application",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0115",
+      "title": "City-Greater-Bendigo-Contractor-handbook-2020.pdf",
+      "filename": "City-Greater-Bendigo-Contractor-handbook-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Contractor-handbook-2020.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Contractor-handbook-2020.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "contractor",
+        "handbook",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0116",
+      "title": "City-Greater-Bendigo-Engaging-New-Members-Factsheet.pdf",
+      "filename": "City-Greater-Bendigo-Engaging-New-Members-Factsheet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Engaging-New-Members-Factsheet.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Engaging-New-Members-Factsheet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "engaging",
+        "new",
+        "members",
+        "factsheet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0117",
+      "title": "City-Greater-Bendigo-Heritage-Gaps-Analysis-Report.pdf",
+      "filename": "City-Greater-Bendigo-Heritage-Gaps-Analysis-Report.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Heritage-Gaps-Analysis-Report.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Heritage-Gaps-Analysis-Report.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "heritage",
+        "gaps",
+        "analysis",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0118",
+      "title": "City-Greater-Bendigo-Holding-waste-wise-plastic-free-event.pdf",
+      "filename": "City-Greater-Bendigo-Holding-waste-wise-plastic-free-event.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Holding-waste-wise-plastic-free-event.pdf",
+      "sections": [
+        "governance_contact",
+        "waste_bins"
+      ],
+      "summary": "City-Greater-Bendigo-Holding-waste-wise-plastic-free-event.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "holding",
+        "waste",
+        "wise",
+        "plastic",
+        "free",
+        "event",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0119",
+      "title": "City-Greater-Bendigo-Liquor-Licence-factsheet.pdf",
+      "filename": "City-Greater-Bendigo-Liquor-Licence-factsheet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Liquor-Licence-factsheet.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Liquor-Licence-factsheet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "liquor",
+        "licence",
+        "factsheet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0120",
+      "title": "City-Greater-Bendigo-Objection-Withdrawal-Form.pdf",
+      "filename": "City-Greater-Bendigo-Objection-Withdrawal-Form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Objection-Withdrawal-Form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Objection-Withdrawal-Form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "objection",
+        "withdrawal",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0121",
+      "title": "City-Greater-Bendigo-Objection-form.pdf",
+      "filename": "City-Greater-Bendigo-Objection-form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Objection-form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Objection-form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "objection",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0122",
+      "title": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions.pdf",
+      "filename": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Purchase-Order-Terms-Conditions.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Purchase-Order-Terms-Conditions.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "purchase",
+        "order",
+        "terms",
+        "conditions",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0123",
+      "title": "City-Greater-Bendigo-Reactivating-Community-Sport-flyer.pdf",
+      "filename": "City-Greater-Bendigo-Reactivating-Community-Sport-flyer.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Reactivating-Community-Sport-flyer.pdf",
+      "sections": [
+        "governance_contact",
+        "recreation_sport"
+      ],
+      "summary": "City-Greater-Bendigo-Reactivating-Community-Sport-flyer.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "reactivating",
+        "community",
+        "sport",
+        "flyer",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0124",
+      "title": "City-Greater-Bendigo-Seasonal-Users-Sports-Facilities-FAQ.PDF",
+      "filename": "City-Greater-Bendigo-Seasonal-Users-Sports-Facilities-FAQ.PDF",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Seasonal-Users-Sports-Facilities-FAQ.PDF",
+      "sections": [
+        "governance_contact",
+        "recreation_sport"
+      ],
+      "summary": "City-Greater-Bendigo-Seasonal-Users-Sports-Facilities-FAQ.PDF",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "seasonal",
+        "users",
+        "sports",
+        "facilities",
+        "faq",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0125",
+      "title": "City-Greater-Bendigo-Sec50-amend-before-notice-request.pdf",
+      "filename": "City-Greater-Bendigo-Sec50-amend-before-notice-request.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Sec50-amend-before-notice-request.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Sec50-amend-before-notice-request.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "sec",
+        "amend",
+        "before",
+        "notice",
+        "request",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0126",
+      "title": "City-Greater-Bendigo-Sec57A-amend-after-notice-request.pdf",
+      "filename": "City-Greater-Bendigo-Sec57A-amend-after-notice-request.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Sec57A-amend-after-notice-request.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Sec57A-amend-after-notice-request.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "sec",
+        "amend",
+        "after",
+        "notice",
+        "request",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0127",
+      "title": "City-Greater-Bendigo-Sponsorship-Support-for-Sporting-Clubs-fact-sheet.pdf",
+      "filename": "City-Greater-Bendigo-Sponsorship-Support-for-Sporting-Clubs-fact-sheet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Sponsorship-Support-for-Sporting-Clubs-fact-sheet.pdf",
+      "sections": [
+        "governance_contact",
+        "recreation_sport"
+      ],
+      "summary": "City-Greater-Bendigo-Sponsorship-Support-for-Sporting-Clubs-fact-sheet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "sponsorship",
+        "support",
+        "for",
+        "sporting",
+        "clubs",
+        "fact",
+        "sheet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0128",
+      "title": "City-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Casual-Users.pdf",
+      "filename": "City-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Casual-Users.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Casual-Users.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Casual-Users.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "terms",
+        "and",
+        "conditions",
+        "occupancy",
+        "casual",
+        "users",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0129",
+      "title": "City-Greater-Bendigo-Volunteer-Retention-and-Re-engagement-Factsheet.pdf",
+      "filename": "City-Greater-Bendigo-Volunteer-Retention-and-Re-engagement-Factsheet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Volunteer-Retention-and-Re-engagement-Factsheet.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Volunteer-Retention-and-Re-engagement-Factsheet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "volunteer",
+        "retention",
+        "and",
+        "engagement",
+        "factsheet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0130",
+      "title": "City-Greater-Bendigo-Walk-Cycle-Greater-Bendigo-Strategy-2019.pdf",
+      "filename": "City-Greater-Bendigo-Walk-Cycle-Greater-Bendigo-Strategy-2019.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-Greater-Bendigo-Walk-Cycle-Greater-Bendigo-Strategy-2019.pdf",
+      "sections": [
+        "governance_contact",
+        "rates_payments",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Walk-Cycle-Greater-Bendigo-Strategy-2019.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "walk",
+        "cycle",
+        "greater",
+        "bendigo",
+        "strategy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0131",
+      "title": "City-of%20Greater-Bendigo-Parking-meter-brochure-Dari.pdf",
+      "filename": "City-of%20Greater-Bendigo-Parking-meter-brochure-Dari.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of%20Greater-Bendigo-Parking-meter-brochure-Dari.pdf",
+      "sections": [
+        "governance_contact",
+        "roads_traffic",
+        "recreation_sport"
+      ],
+      "summary": "City-of%20Greater-Bendigo-Parking-meter-brochure-Dari.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "parking",
+        "meter",
+        "brochure",
+        "dari",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0132",
+      "title": "City-of-Greater-Bendifo-Turf-Wicket-Maintenance-Guidelines.pdf",
+      "filename": "City-of-Greater-Bendifo-Turf-Wicket-Maintenance-Guidelines.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of-Greater-Bendifo-Turf-Wicket-Maintenance-Guidelines.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendifo-Turf-Wicket-Maintenance-Guidelines.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendifo",
+        "turf",
+        "wicket",
+        "maintenance",
+        "guidelines",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0133",
+      "title": "City-of-Greater-Bendigo-Healthy-Sporting-Clubs-booklet.pdf",
+      "filename": "City-of-Greater-Bendigo-Healthy-Sporting-Clubs-booklet.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of-Greater-Bendigo-Healthy-Sporting-Clubs-booklet.pdf",
+      "sections": [
+        "governance_contact",
+        "recreation_sport",
+        "health_safety"
+      ],
+      "summary": "City-of-Greater-Bendigo-Healthy-Sporting-Clubs-booklet.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "healthy",
+        "sporting",
+        "clubs",
+        "booklet",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0134",
+      "title": "City-of-Greater-Bendigo-Indigenous-Plant-Book-3rd-Edition.pdf",
+      "filename": "City-of-Greater-Bendigo-Indigenous-Plant-Book-3rd-Edition.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of-Greater-Bendigo-Indigenous-Plant-Book-3rd-Edition.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Indigenous-Plant-Book-3rd-Edition.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "indigenous",
+        "plant",
+        "book",
+        "edition",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0135",
+      "title": "City-of-Greater-Bendigo-Parking-meter-brochure-Karen.pdf",
+      "filename": "City-of-Greater-Bendigo-Parking-meter-brochure-Karen.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of-Greater-Bendigo-Parking-meter-brochure-Karen.pdf",
+      "sections": [
+        "governance_contact",
+        "roads_traffic",
+        "recreation_sport"
+      ],
+      "summary": "City-of-Greater-Bendigo-Parking-meter-brochure-Karen.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "parking",
+        "meter",
+        "brochure",
+        "karen",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0136",
+      "title": "City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Commercial-Use.pdf",
+      "filename": "City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Commercial-Use.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Commercial-Use.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Commercial-Use.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "terms",
+        "and",
+        "conditions",
+        "occupancy",
+        "commercial",
+        "use",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0137",
+      "title": "City-of-greater-bendigo-Parking-meter-brochure-Dinka.pdf",
+      "filename": "City-of-greater-bendigo-Parking-meter-brochure-Dinka.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/City-of-greater-bendigo-Parking-meter-brochure-Dinka.pdf",
+      "sections": [
+        "governance_contact",
+        "roads_traffic",
+        "recreation_sport"
+      ],
+      "summary": "City-of-greater-bendigo-Parking-meter-brochure-Dinka.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "parking",
+        "meter",
+        "brochure",
+        "dinka",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0138",
+      "title": "Community-Grants-Auspice-Agreement-Form-Application.pdf",
+      "filename": "Community-Grants-Auspice-Agreement-Form-Application.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/Community-Grants-Auspice-Agreement-Form-Application.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "Community-Grants-Auspice-Agreement-Form-Application.pdf",
+      "search_tags": [
+        "community",
+        "grants",
+        "auspice",
+        "agreement",
+        "form",
+        "application",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0139",
+      "title": "Heritage-Advisory-Committee-Terms-of-Reference-2022.pdf",
+      "filename": "Heritage-Advisory-Committee-Terms-of-Reference-2022.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/Heritage-Advisory-Committee-Terms-of-Reference-2022.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Heritage-Advisory-Committee-Terms-of-Reference-2022.pdf",
+      "search_tags": [
+        "heritage",
+        "advisory",
+        "committee",
+        "terms",
+        "reference",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0140",
+      "title": "VLGA-Womens-Charter-Greater-Bendigo-Signatory.pdf",
+      "filename": "VLGA-Womens-Charter-Greater-Bendigo-Signatory.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-08/VLGA-Womens-Charter-Greater-Bendigo-Signatory.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "VLGA-Womens-Charter-Greater-Bendigo-Signatory.pdf",
+      "search_tags": [
+        "vlga",
+        "womens",
+        "charter",
+        "greater",
+        "bendigo",
+        "signatory",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0141",
+      "title": "A-Visit-to-Ulumbarra-Theatre-Social-Story.pdf",
+      "filename": "A-Visit-to-Ulumbarra-Theatre-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/A-Visit-to-Ulumbarra-Theatre-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "A-Visit-to-Ulumbarra-Theatre-Social-Story.pdf",
+      "search_tags": [
+        "visit",
+        "ulumbarra",
+        "theatre",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0142",
+      "title": "Axedale-Community-Plan-2022-2025.pdf",
+      "filename": "Axedale-Community-Plan-2022-2025.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Axedale-Community-Plan-2022-2025.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Axedale-Community-Plan-2022-2025.pdf",
+      "search_tags": [
+        "axedale",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0143",
+      "title": "City-Greater-Bendigo-Affordable-Housing-Action-Plan-2021.pdf",
+      "filename": "City-Greater-Bendigo-Affordable-Housing-Action-Plan-2021.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Affordable-Housing-Action-Plan-2021.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Affordable-Housing-Action-Plan-2021.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "affordable",
+        "housing",
+        "action",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0144",
+      "title": "City-Greater-Bendigo-Annual-Report-2020-2021.pdf",
+      "filename": "City-Greater-Bendigo-Annual-Report-2020-2021.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Annual-Report-2020-2021.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Annual-Report-2020-2021.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "annual",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0145",
+      "title": "City-Greater-Bendigo-Budget-2023-2024.pdf",
+      "filename": "City-Greater-Bendigo-Budget-2023-2024.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Budget-2023-2024.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Budget-2023-2024.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "budget",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0146",
+      "title": "City-Greater-Bendigo-Planning-Information-Advertising-signs.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Advertising-signs.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Advertising-signs.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Advertising-signs.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "advertising",
+        "signs",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0147",
+      "title": "City-Greater-Bendigo-Planning-Information-Bushfire-Management-Overlay.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Bushfire-Management-Overlay.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Bushfire-Management-Overlay.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Bushfire-Management-Overlay.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "bushfire",
+        "management",
+        "overlay",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0148",
+      "title": "City-Greater-Bendigo-Planning-Information-Covenants.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Covenants.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Covenants.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Covenants.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "covenants",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0149",
+      "title": "City-Greater-Bendigo-Planning-Information-Heritage-Overlay.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Heritage-Overlay.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Heritage-Overlay.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Heritage-Overlay.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "heritage",
+        "overlay",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0150",
+      "title": "City-Greater-Bendigo-Planning-Information-Rural-dwellings.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Rural-dwellings.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Rural-dwellings.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Rural-dwellings.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "rural",
+        "dwellings",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0151",
+      "title": "City-Greater-Bendigo-Planning-Information-Section-173-agreements.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Section-173-agreements.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Section-173-agreements.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Section-173-agreements.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "section",
+        "agreements",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0152",
+      "title": "City-Greater-Bendigo-Planning-Information-Subdivision.pdf",
+      "filename": "City-Greater-Bendigo-Planning-Information-Subdivision.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/City-Greater-Bendigo-Planning-Information-Subdivision.pdf",
+      "sections": [
+        "governance_contact",
+        "planning_building",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Planning-Information-Subdivision.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "planning",
+        "information",
+        "subdivision",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0153",
+      "title": "Eaglehawk-and-District-Community-Plan.pdf",
+      "filename": "Eaglehawk-and-District-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Eaglehawk-and-District-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Eaglehawk-and-District-Community-Plan.pdf",
+      "search_tags": [
+        "eaglehawk",
+        "and",
+        "district",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0154",
+      "title": "Elmore-Community-plan.pdf",
+      "filename": "Elmore-Community-plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Elmore-Community-plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Elmore-Community-plan.pdf",
+      "search_tags": [
+        "elmore",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0155",
+      "title": "Goornong-and-District-Community-Plan-2012.pdf",
+      "filename": "Goornong-and-District-Community-Plan-2012.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Goornong-and-District-Community-Plan-2012.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Goornong-and-District-Community-Plan-2012.pdf",
+      "search_tags": [
+        "goornong",
+        "and",
+        "district",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0156",
+      "title": "Greater-Bendigo-2030-Zero-Emissions-Roadmap.pdf",
+      "filename": "Greater-Bendigo-2030-Zero-Emissions-Roadmap.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Greater-Bendigo-2030-Zero-Emissions-Roadmap.pdf",
+      "sections": [
+        "governance_contact",
+        "roads_traffic"
+      ],
+      "summary": "Greater-Bendigo-2030-Zero-Emissions-Roadmap.pdf",
+      "search_tags": [
+        "greater",
+        "bendigo",
+        "zero",
+        "emissions",
+        "roadmap",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0157",
+      "title": "Heathcote-Community-Plan-2021-2025.pdf",
+      "filename": "Heathcote-Community-Plan-2021-2025.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Heathcote-Community-Plan-2021-2025.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Heathcote-Community-Plan-2021-2025.pdf",
+      "search_tags": [
+        "heathcote",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0158",
+      "title": "Junortoun-Community-Plan-2023-2027.pdf",
+      "filename": "Junortoun-Community-Plan-2023-2027.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Junortoun-Community-Plan-2023-2027.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Junortoun-Community-Plan-2023-2027.pdf",
+      "search_tags": [
+        "junortoun",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0159",
+      "title": "Kamarooka-Community-Plan.pdf",
+      "filename": "Kamarooka-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Kamarooka-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Kamarooka-Community-Plan.pdf",
+      "search_tags": [
+        "kamarooka",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0160",
+      "title": "Kangaroo-Flat-Community-Plan.pdf",
+      "filename": "Kangaroo-Flat-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Kangaroo-Flat-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Kangaroo-Flat-Community-Plan.pdf",
+      "search_tags": [
+        "kangaroo",
+        "flat",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0161",
+      "title": "Lockwood-Community-Plan.pdf",
+      "filename": "Lockwood-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Lockwood-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Lockwood-Community-Plan.pdf",
+      "search_tags": [
+        "lockwood",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0162",
+      "title": "Maiden-Gully-Community-Plan.pdf",
+      "filename": "Maiden-Gully-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Maiden-Gully-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Maiden-Gully-Community-Plan.pdf",
+      "search_tags": [
+        "maiden",
+        "gully",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0163",
+      "title": "Mia-Mia-Community-Plan.pdf",
+      "filename": "Mia-Mia-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Mia-Mia-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Mia-Mia-Community-Plan.pdf",
+      "search_tags": [
+        "mia",
+        "mia",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0164",
+      "title": "Neilborough-Community-Plan.pdf",
+      "filename": "Neilborough-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Neilborough-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Neilborough-Community-Plan.pdf",
+      "search_tags": [
+        "neilborough",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0165",
+      "title": "Raywood-Community-Plan.pdf",
+      "filename": "Raywood-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Raywood-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Raywood-Community-Plan.pdf",
+      "search_tags": [
+        "raywood",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0166",
+      "title": "Sebastian-Community-Plan.pdf",
+      "filename": "Sebastian-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Sebastian-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Sebastian-Community-Plan.pdf",
+      "search_tags": [
+        "sebastian",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0167",
+      "title": "Strathfieldsaye-Community-Plan.pdf",
+      "filename": "Strathfieldsaye-Community-Plan.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Strathfieldsaye-Community-Plan.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Strathfieldsaye-Community-Plan.pdf",
+      "search_tags": [
+        "strathfieldsaye",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0168",
+      "title": "Woodvale-Community-Plan-2016-2020.pdf",
+      "filename": "Woodvale-Community-Plan-2016-2020.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-09/Woodvale-Community-Plan-2016-2020.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "Woodvale-Community-Plan-2016-2020.pdf",
+      "search_tags": [
+        "woodvale",
+        "community",
+        "plan",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0169",
+      "title": "CIty-Greater-Bendigo-Community-Grants-Information-workbook.pdf",
+      "filename": "CIty-Greater-Bendigo-Community-Grants-Information-workbook.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-10/CIty-Greater-Bendigo-Community-Grants-Information-workbook.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "CIty-Greater-Bendigo-Community-Grants-Information-workbook.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "community",
+        "grants",
+        "information",
+        "workbook",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0170",
+      "title": "City-Greater-Bendigo-Appropriate-Workplace-Behaviour-Policy.pdf",
+      "filename": "City-Greater-Bendigo-Appropriate-Workplace-Behaviour-Policy.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-10/City-Greater-Bendigo-Appropriate-Workplace-Behaviour-Policy.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Appropriate-Workplace-Behaviour-Policy.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "appropriate",
+        "workplace",
+        "behaviour",
+        "policy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0171",
+      "title": "City-Greater-Bendigo-Municipal-Fire-Management-Plan-October-2023.pdf",
+      "filename": "City-Greater-Bendigo-Municipal-Fire-Management-Plan-October-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-10/City-Greater-Bendigo-Municipal-Fire-Management-Plan-October-2023.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Municipal-Fire-Management-Plan-October-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "municipal",
+        "fire",
+        "management",
+        "plan",
+        "october",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0172",
+      "title": "City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Seasonal-User.pdf",
+      "filename": "City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Seasonal-User.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-10/City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Seasonal-User.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Terms-and-Conditions-of-Occupancy-Seasonal-User.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "terms",
+        "and",
+        "conditions",
+        "occupancy",
+        "seasonal",
+        "user",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0173",
+      "title": "City-Greater-Bendigo-Wildlife-friendly-garden-guide.pdf",
+      "filename": "City-Greater-Bendigo-Wildlife-friendly-garden-guide.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-11/City-Greater-Bendigo-Wildlife-friendly-garden-guide.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Wildlife-friendly-garden-guide.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "wildlife",
+        "friendly",
+        "garden",
+        "guide",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0174",
+      "title": "Lake-Weeroona-Playspace-Access-Key.pdf",
+      "filename": "Lake-Weeroona-Playspace-Access-Key.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-11/Lake-Weeroona-Playspace-Access-Key.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Lake-Weeroona-Playspace-Access-Key.pdf",
+      "search_tags": [
+        "lake",
+        "weeroona",
+        "playspace",
+        "access",
+        "key",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0175",
+      "title": "Lake-Weeroona-Playspace-Social-Story.pdf",
+      "filename": "Lake-Weeroona-Playspace-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-11/Lake-Weeroona-Playspace-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Lake-Weeroona-Playspace-Social-Story.pdf",
+      "search_tags": [
+        "lake",
+        "weeroona",
+        "playspace",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0176",
+      "title": "City-Greater-Bendigo-Early-Years-Infrastructure-Framework.pdf",
+      "filename": "City-Greater-Bendigo-Early-Years-Infrastructure-Framework.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-12/City-Greater-Bendigo-Early-Years-Infrastructure-Framework.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Early-Years-Infrastructure-Framework.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "early",
+        "years",
+        "infrastructure",
+        "framework",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0177",
+      "title": "City-Greater-Bendigo-Parks-Gardens-FAQ-2023.pdf",
+      "filename": "City-Greater-Bendigo-Parks-Gardens-FAQ-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2023-12/City-Greater-Bendigo-Parks-Gardens-FAQ-2023.pdf",
+      "sections": [
+        "governance_contact",
+        "recreation_sport"
+      ],
+      "summary": "City-Greater-Bendigo-Parks-Gardens-FAQ-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "parks",
+        "gardens",
+        "faq",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0178",
+      "title": "City-Greater-Bendigo-Assistance-Dog-Application-form.pdf",
+      "filename": "City-Greater-Bendigo-Assistance-Dog-Application-form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-01/City-Greater-Bendigo-Assistance-Dog-Application-form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Assistance-Dog-Application-form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "assistance",
+        "dog",
+        "application",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0179",
+      "title": "City-Greater-Bendigo-Client-Authority-Form.pdf",
+      "filename": "City-Greater-Bendigo-Client-Authority-Form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-01/City-Greater-Bendigo-Client-Authority-Form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Client-Authority-Form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "client",
+        "authority",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0180",
+      "title": "City-Greater-Bendigo-Hard-soft-plastics-guide-2024_0.pdf",
+      "filename": "City-Greater-Bendigo-Hard-soft-plastics-guide-2024_0.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-02/City-Greater-Bendigo-Hard-soft-plastics-guide-2024_0.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Hard-soft-plastics-guide-2024_0.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "hard",
+        "soft",
+        "plastics",
+        "guide",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0181",
+      "title": "City-Greater-Bendigo-Nature-Strip-Guidelines.pdf",
+      "filename": "City-Greater-Bendigo-Nature-Strip-Guidelines.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-02/City-Greater-Bendigo-Nature-Strip-Guidelines.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Nature-Strip-Guidelines.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "nature",
+        "strip",
+        "guidelines",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0182",
+      "title": "City-Greater-Bendigo-Annual-Environment-Report-2022-2023-Summary.pdf",
+      "filename": "City-Greater-Bendigo-Annual-Environment-Report-2022-2023-Summary.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-04/City-Greater-Bendigo-Annual-Environment-Report-2022-2023-Summary.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Annual-Environment-Report-2022-2023-Summary.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "annual",
+        "environment",
+        "report",
+        "summary",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0183",
+      "title": "City-Greater-Bendigo-Annual-Environment-Report-2022-2023.pdf",
+      "filename": "City-Greater-Bendigo-Annual-Environment-Report-2022-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-04/City-Greater-Bendigo-Annual-Environment-Report-2022-2023.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Annual-Environment-Report-2022-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "annual",
+        "environment",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0184",
+      "title": "City-Greater-Bendigo-city-centre-car-parking-map-2024.pdf",
+      "filename": "City-Greater-Bendigo-city-centre-car-parking-map-2024.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-04/City-Greater-Bendigo-city-centre-car-parking-map-2024.pdf",
+      "sections": [
+        "governance_contact",
+        "roads_traffic",
+        "recreation_sport"
+      ],
+      "summary": "City-Greater-Bendigo-city-centre-car-parking-map-2024.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "city",
+        "centre",
+        "car",
+        "parking",
+        "map",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0185",
+      "title": "City-Greater-Bendigo-Activities-in-a-Public-Place-Application.pdf",
+      "filename": "City-Greater-Bendigo-Activities-in-a-Public-Place-Application.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-06/City-Greater-Bendigo-Activities-in-a-Public-Place-Application.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Activities-in-a-Public-Place-Application.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "activities",
+        "public",
+        "place",
+        "application",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0186",
+      "title": "City-Greater-Bendigo-Keeping-of-Animals-Adjoining-Landowner-Consent-Form.pdf",
+      "filename": "City-Greater-Bendigo-Keeping-of-Animals-Adjoining-Landowner-Consent-Form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-06/City-Greater-Bendigo-Keeping-of-Animals-Adjoining-Landowner-Consent-Form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Keeping-of-Animals-Adjoining-Landowner-Consent-Form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "keeping",
+        "animals",
+        "adjoining",
+        "landowner",
+        "consent",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0187",
+      "title": "Engine-Room-Social-Story.pdf",
+      "filename": "Engine-Room-Social-Story.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-06/Engine-Room-Social-Story.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "Engine-Room-Social-Story.pdf",
+      "search_tags": [
+        "engine",
+        "room",
+        "social",
+        "story",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0188",
+      "title": "City-Greater-Bendigo-Annual-Report-2022-2023.pdf",
+      "filename": "City-Greater-Bendigo-Annual-Report-2022-2023.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-07/City-Greater-Bendigo-Annual-Report-2022-2023.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Annual-Report-2022-2023.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "annual",
+        "report",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0189",
+      "title": "City-Greater-Bendigo-Australian-Citizenship-Workbook.pdf",
+      "filename": "City-Greater-Bendigo-Australian-Citizenship-Workbook.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-07/City-Greater-Bendigo-Australian-Citizenship-Workbook.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Australian-Citizenship-Workbook.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "australian",
+        "citizenship",
+        "workbook",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0190",
+      "title": "City-Greater-Bendigo-Budget-2024-2025.pdf",
+      "filename": "City-Greater-Bendigo-Budget-2024-2025.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-07/City-Greater-Bendigo-Budget-2024-2025.pdf",
+      "sections": [
+        "governance_contact",
+        "financials"
+      ],
+      "summary": "City-Greater-Bendigo-Budget-2024-2025.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "budget",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0191",
+      "title": "City-Greater-Bendigo-Healthy-food-drink-choices-community-events.pdf",
+      "filename": "City-Greater-Bendigo-Healthy-food-drink-choices-community-events.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-07/City-Greater-Bendigo-Healthy-food-drink-choices-community-events.pdf",
+      "sections": [
+        "governance_contact",
+        "health_safety"
+      ],
+      "summary": "City-Greater-Bendigo-Healthy-food-drink-choices-community-events.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "healthy",
+        "food",
+        "drink",
+        "choices",
+        "community",
+        "events",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0192",
+      "title": "City-Greater-Bendigo-Powerline-Management-Bendigo-Declared-Urban-Area-Map.pdf",
+      "filename": "City-Greater-Bendigo-Powerline-Management-Bendigo-Declared-Urban-Area-Map.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-07/City-Greater-Bendigo-Powerline-Management-Bendigo-Declared-Urban-Area-Map.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Powerline-Management-Bendigo-Declared-Urban-Area-Map.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "powerline",
+        "management",
+        "bendigo",
+        "declared",
+        "urban",
+        "area",
+        "map",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0193",
+      "title": "City-Greater-Bendigo-2024-Fair-Access-Guide.pdf",
+      "filename": "City-Greater-Bendigo-2024-Fair-Access-Guide.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-Greater-Bendigo-2024-Fair-Access-Guide.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-2024-Fair-Access-Guide.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "fair",
+        "access",
+        "guide",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0194",
+      "title": "City-Greater-Bendigo-Community-Grants-Policy.pdf",
+      "filename": "City-Greater-Bendigo-Community-Grants-Policy.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-Greater-Bendigo-Community-Grants-Policy.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Community-Grants-Policy.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "community",
+        "grants",
+        "policy",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0195",
+      "title": "City-Greater-Bendigo-Fair-Access-Self-Assessment-Tool-2024.pdf",
+      "filename": "City-Greater-Bendigo-Fair-Access-Self-Assessment-Tool-2024.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-Greater-Bendigo-Fair-Access-Self-Assessment-Tool-2024.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Fair-Access-Self-Assessment-Tool-2024.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "fair",
+        "access",
+        "self",
+        "assessment",
+        "tool",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0196",
+      "title": "City-Greater-Bendigo-Information-for-people-experiencing-homelessness.pdf",
+      "filename": "City-Greater-Bendigo-Information-for-people-experiencing-homelessness.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-Greater-Bendigo-Information-for-people-experiencing-homelessness.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-Information-for-people-experiencing-homelessness.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "information",
+        "for",
+        "people",
+        "experiencing",
+        "homelessness",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0197",
+      "title": "City-Greater-Bendigo-Local-Law-11.pdf",
+      "filename": "City-Greater-Bendigo-Local-Law-11.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-Greater-Bendigo-Local-Law-11.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-Greater-Bendigo-Local-Law-11.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "local",
+        "law",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0198",
+      "title": "City-Greater-Bendigo-temporary-onsite-habitation-application-form.pdf",
+      "filename": "City-Greater-Bendigo-temporary-onsite-habitation-application-form.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-Greater-Bendigo-temporary-onsite-habitation-application-form.pdf",
+      "sections": [
+        "governance_contact",
+        "forms_applications"
+      ],
+      "summary": "City-Greater-Bendigo-temporary-onsite-habitation-application-form.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "temporary",
+        "onsite",
+        "habitation",
+        "application",
+        "form",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0199",
+      "title": "City-of-Greater-Bendigo-Community-Survey-Template-2024.pdf",
+      "filename": "City-of-Greater-Bendigo-Community-Survey-Template-2024.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-of-Greater-Bendigo-Community-Survey-Template-2024.pdf",
+      "sections": [
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Community-Survey-Template-2024.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "community",
+        "survey",
+        "template",
+        "pdf"
+      ]
+    },
+    {
+      "doc_id": "doc_0200",
+      "title": "City-of-Greater-Bendigo-Fair-Access-Action-Plan-Template-2024.pdf",
+      "filename": "City-of-Greater-Bendigo-Fair-Access-Action-Plan-Template-2024.pdf",
+      "url": "https://www.bendigo.vic.gov.au/sites/default/files/2024-08/City-of-Greater-Bendigo-Fair-Access-Action-Plan-Template-2024.pdf",
+      "sections": [
+        "governance_contact",
+        "policies_strategies"
+      ],
+      "summary": "City-of-Greater-Bendigo-Fair-Access-Action-Plan-Template-2024.pdf",
+      "search_tags": [
+        "city",
+        "greater",
+        "bendigo",
+        "fair",
+        "access",
+        "action",
+        "plan",
+        "template",
+        "pdf"
+      ]
+    }
+  ]
+}
